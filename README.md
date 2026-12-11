@@ -3,13 +3,13 @@
 Sitio editorial estático de Igni Wellness House, con Astro, TypeScript y Tailwind.
 
 ```sh
-pnpm install --frozen-lockfile --ignore-scripts
+pnpm install --frozen-lockfile
 pnpm dev
 pnpm check
 pnpm build
 ```
 
-El proyecto fija la versión de pnpm en `package.json` y las dependencias en `pnpm-lock.yaml`. La portada usa renders y el logotipo del sitio público de Igni. «Una casa para volver a ti» es una propuesta de texto para revisión. El modo claro u oscuro sigue el sistema hasta que el visitante elige uno. La apertura de portada se ejecuta una vez por sesión y las transiciones entre páginas usan el enrutador de Astro.
+El proyecto fija la versión de pnpm en `package.json` y las dependencias en `pnpm-lock.yaml`. `pnpm-workspace.yaml` registra las versiones de esbuild y sharp autorizadas para ejecutar sus scripts de instalación. La portada usa renders y el logotipo del sitio público de Igni. «Una casa para volver a ti» es una propuesta de texto para revisión. El modo claro u oscuro sigue el sistema hasta que el visitante elige uno. La apertura de portada se ejecuta una vez por sesión y las transiciones entre páginas usan el enrutador de Astro.
 
 ## Arquitectura
 
