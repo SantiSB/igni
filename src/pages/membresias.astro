@@ -1,0 +1,85 @@
+---
+import MembershipCatalog from '../components/memberships/MembershipCatalog.astro';
+import ArchivePhoto from '../components/ui/ArchivePhoto.astro';
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import { routes, whatsappUrl } from '../config/site';
+import { archivePhoto } from '../content/media-archive';
+import { membershipChoices } from '../content/memberships';
+import Site from '../layouts/Site.astro';
+
+const description = 'Compara Semilla, Raíz, Fuego y Tierra, las membresías 2027 de Igni Wellness House en Bogotá.';
+const lamp = archivePhoto('apertura', 'dsc00580');
+const opening = archivePhoto('apertura', 'dsc00746');
+---
+
+<Site metadata={{ title: 'Membresías de bienestar en Bogotá | Igni', description }}>
+  <header class="membership-intro bg-surface">
+    <div class="wrap membership-entry">
+      <div class="py-[clamp(1.75rem,5vw,4rem)]">
+        <p class="eyebrow text-brand">Catálogo 2027</p>
+        <h1 class="display-heading mt-2">Membresías <span class="text-brand">Igni.</span></h1>
+        <p class="mt-3 max-w-[45ch] text-muted">Cada ingreso equivale a una experiencia de 60 minutos a elección. Todas las membresías incluyen un evento de comunidad.</p>
+      </div>
+      <div class="lamp">
+        <ArchivePhoto photo={lamp} alt="Luz cálida sobre la madera de Igni" sizes="(min-width: 44rem) 27vw, 94vw" />
+      </div>
+    </div>
+  </header>
+
+  <MembershipCatalog />
+
+  <section class="bg-surface py-[clamp(2.5rem,6vw,5rem)]" aria-labelledby="beneficios">
+    <div class="wrap">
+      <h2 class="mb-5" id="beneficios">Elige cómo usar cada ingreso.</h2>
+      <ul role="list" class="grid gap-x-6 gap-y-4 layout:grid-cols-3">
+        {membershipChoices.map(({ title, description }) => (
+          <li class="border-t border-line pt-4">
+            <h3 class="mb-2">{title}</h3>
+            <p class="text-muted">{description}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap section-space" aria-labelledby="origen">
+    <div class="origin">
+      <div class="p-[clamp(1.1rem,4vw,3.6rem)]">
+        <p class="eyebrow text-brand">Comunidad fundadora</p>
+        <h2 class="mt-2" id="origen">Origen.</h2>
+        <p class="mt-3 max-w-[39ch] text-muted">La invitación con la que nació la comunidad de Igni. Conoce sus cinco rituales y su lugar en la historia de la casa.</p>
+        <ButtonLink href={routes.originMembership} variant="outline" class="mt-5">Conocer Origen <span class="ml-2" aria-hidden="true">↗</span></ButtonLink>
+      </div>
+      <div class="origin-media">
+        <ArchivePhoto photo={opening} alt="Práctica de movimiento durante la apertura de Igni" sizes="(min-width: 44rem) 45vw, 94vw" />
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-surface py-[clamp(2.4rem,5vw,4rem)]" aria-labelledby="elige-membresia">
+    <div class="wrap flex flex-wrap items-end justify-between gap-x-5 gap-y-4">
+      <div>
+        <h2 id="elige-membresia">Encuentra tu membresía.</h2>
+        <p class="mt-3 max-w-[52ch] text-muted">Cuéntanos qué prácticas te interesan y consulta qué planes están disponibles.</p>
+      </div>
+      <ButtonLink href={whatsappUrl}>Consultar por WhatsApp <span class="ml-2" aria-hidden="true">↗</span></ButtonLink>
+    </div>
+  </section>
+</Site>
+
+<style>
+  .membership-entry { display: grid; align-items: stretch; }
+  .lamp { height: clamp(5.5rem,23vw,9rem); overflow: clip; }
+  .lamp :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: center 52%; }
+  .membership-intro .display-heading { font-size: clamp(2.7rem, 6.5vw, 7.25rem); }
+  .origin { display: grid; overflow: clip; border: 1px solid var(--palette-line); border-radius: var(--radius-photo); background: var(--palette-surface); }
+  .origin-media { position: relative; aspect-ratio: 1.6; }
+  .origin-media :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 44%; }
+  @media (min-width: 44rem) {
+    .membership-entry { grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); gap: 1rem; }
+    .lamp { height: auto; position: relative; }
+    .lamp :global(img) { position: absolute; inset: 0; }
+    .origin { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+    .origin-media { aspect-ratio: auto; }
+  }
+</style>

@@ -1,0 +1,35 @@
+---
+import { getImage } from 'astro:assets';
+import houseImage from '../../assets/casa.png';
+import { noIndexPaths, site } from '../../config/site';
+import { canonicalUrl, type PageMetadata } from '../../seo/metadata';
+
+interface Props {
+  metadata: PageMetadata;
+}
+
+const { metadata } = Astro.props;
+const { title, description, index = !noIndexPaths.includes(Astro.url.pathname) } = metadata;
+const image = metadata.image ?? { src: houseImage, alt: 'Visualización de la recepción de Igni Wellness House' };
+const socialImage = index
+  ? await getImage({ src: image.src, width: Math.min(image.src.width, 1200), format: 'jpeg' })
+  : undefined;
+const canonical = canonicalUrl(Astro.url.pathname);
+---
+
+<title>{title}</title>
+<meta name="description" content={description} />
+{index ? (
+  <>
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:locale" content={site.language.replace('-', '_')} />
+    <meta property="og:url" content={canonical} />
+    {socialImage && <meta property="og:image" content={canonicalUrl(socialImage.src)} />}
+    <meta property="og:image:alt" content={image.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </>
+) : <meta name="robots" content="noindex" />}

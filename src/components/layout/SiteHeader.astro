@@ -1,0 +1,79 @@
+---
+import { routes, visitPath, visitSectionId } from '../../config/site';
+import BrandLink from '../ui/BrandLink.astro';
+import ButtonLink from '../ui/ButtonLink.astro';
+import WhatsAppFloat from './WhatsAppFloat.astro';
+import MobileMenu from './MobileMenu.astro';
+import NavLinks from './NavLinks.astro';
+import ThemeToggle from './ThemeToggle.astro';
+
+const currentPath = Astro.url.pathname;
+const cinematic = currentPath === routes.home;
+const visitHref = cinematic ? `#${visitSectionId}` : visitPath;
+---
+
+<igni-site-header class:list={['site-header', cinematic && 'over-hero']}>
+  <header class="wrap relative flex min-h-(--site-header-height) items-center justify-between gap-3">
+    <BrandLink />
+    <nav class="hidden items-center gap-[clamp(.85rem,2.5vw,2.75rem)] nav:flex" aria-label="Principal">
+      <NavLinks currentPath={currentPath} />
+    </nav>
+    <div class="flex items-center gap-2 nav:gap-3">
+      <div class:list={[cinematic && 'hidden nav:block']}>
+        <WhatsAppFloat />
+      </div>
+      <div class:list={['desktop-theme', cinematic && 'hidden nav:block']}>
+        <ThemeToggle />
+      </div>
+      <div class="hidden nav:block">
+        <ButtonLink class="visit" variant={cinematic ? 'outline' : 'primary'} href={visitHref}>Visítanos{cinematic && <span class="ml-2" aria-hidden="true">↗</span>}</ButtonLink>
+      </div>
+      <MobileMenu currentPath={currentPath} cinematic={cinematic} />
+    </div>
+  </header>
+</igni-site-header>
+
+<style>
+  .site-header {
+    display: block;
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 20;
+    background-color: var(--palette-canvas);
+    color: var(--palette-ink);
+  }
+
+  @media (min-width: 51rem) {
+    .site-header:not(.over-hero) { position: relative; }
+  }
+
+  .over-hero { margin-block-end: calc(-1 * var(--site-header-height)); }
+
+  .over-hero:not([data-scrolled]) {
+    --header-ink: var(--palette-on-hero);
+    --header-border: var(--hero-border);
+    background-color: transparent;
+    background-image: linear-gradient(var(--palette-hero-shadow), transparent);
+    color: var(--header-ink);
+  }
+
+  .over-hero:not([data-scrolled]) header {
+    box-shadow: 0 1px 0 var(--header-border);
+  }
+
+  .over-hero:not([data-scrolled]) :global(header > a),
+  .over-hero:not([data-scrolled]) :global(nav[aria-label="Principal"] a),
+  .over-hero:not([data-scrolled]) .desktop-theme :global(button),
+  .over-hero:not([data-scrolled]) :global(.visit) { color: var(--header-ink); }
+
+  .over-hero:not([data-scrolled]) :global(.visit),
+  .over-hero:not([data-scrolled]) .desktop-theme :global(button) { border-color: var(--header-border); }
+
+  .over-hero:not([data-scrolled]) .desktop-theme :global(button:hover) { background: var(--palette-hero); }
+  .over-hero:not([data-scrolled]) :global(header :focus-visible) { outline-color: var(--header-ink); }
+  .over-hero:not([data-scrolled]) :global(.mobile-links :focus-visible) { outline-color: var(--palette-brand); }
+</style>
+
+<script>
+  import '../../browser/site-header';
+</script>

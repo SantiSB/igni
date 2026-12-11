@@ -1,0 +1,16 @@
+---
+import ButtonLink from '../../components/ui/ButtonLink.astro';
+import PageHeading from '../../components/ui/PageHeading.astro';
+import { routes, whatsappUrl } from '../../config/site';
+import Site from '../../layouts/Site.astro';
+
+const description = 'Consulta con Igni por los profesionales disponibles para sesiones y por las oportunidades de colaboración.';
+---
+
+<Site metadata={{ title: 'Terapeutas | Igni Wellness House', description }}>
+  <PageHeading eyebrow="Igni Wellness House" description={description}>Terapeutas.</PageHeading>
+  <section class="wrap section-after-heading flex flex-wrap gap-3" aria-label="Contacto y colaboración">
+    <ButtonLink href={whatsappUrl}>Consultar por profesionales</ButtonLink>
+    <ButtonLink variant="outline" href={routes.practice}>¿Eres terapeuta?</ButtonLink>
+  </section>
+</Site>

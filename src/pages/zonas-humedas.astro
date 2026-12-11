@@ -1,0 +1,33 @@
+---
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import CatalogOffers from '../components/ui/CatalogOffers.astro';
+import PageHeading from '../components/ui/PageHeading.astro';
+import { routes, site } from '../config/site';
+import { catalogDocuments, thermalOffers } from '../content/catalog-2027';
+import Site from '../layouts/Site.astro';
+
+const description = 'Consulta los rituales de sauna y baño frío, la hora valle, los bonos compartibles y los planes de grupo de Igni en Bogotá.';
+---
+
+<Site metadata={{ title: `Zonas húmedas y Ritual Termal | ${site.name}`, description }}>
+  <PageHeading eyebrow="Catálogo 2027" description={description}>Zonas húmedas.</PageHeading>
+  <section class="wrap section-after-heading" aria-labelledby="ritual-termal">
+    <h2 id="ritual-termal" class="mb-4">Calor, frío y calma.</h2>
+    <p class="max-w-[68ch] text-muted">El Ritual Termal dura 60 minutos y recorre tres rondas de sauna seca, tina de hielo y descanso. La ficha describe sesiones guiadas y libres. Consulta la modalidad disponible al reservar.</p>
+    <ol class="mt-6 grid gap-4 layout:grid-cols-3">
+      <li class="border-t border-line pt-4"><h3>Calor</h3><p class="mt-2 text-muted">Sauna seca en silencio, 12 minutos.</p></li>
+      <li class="border-t border-line pt-4"><h3>Frío</h3><p class="mt-2 text-muted">Tina de hielo con temporizador visible, hasta 3 minutos.</p></li>
+      <li class="border-t border-line pt-4"><h3>Calma</h3><p class="mt-2 text-muted">Descanso e hidratación, 6 minutos.</p></li>
+    </ol>
+  </section>
+  <section class="wrap section-after-heading" aria-labelledby="planes-termales">
+    <h2 id="planes-termales" class="mb-4">Planes termales</h2>
+    <p class="mb-6 max-w-[68ch] text-muted">Precios del catálogo 2027 con IVA incluido. Se requiere reserva previa. Los bonos son compartibles y no se canjean por membresías. Cada ingreso de una membresía puede usarse en un Ritual Termal.</p>
+    <CatalogOffers offers={thermalOffers} />
+    <p class="mt-6 max-w-[68ch] text-muted">El catálogo indica reservas por bloques de 15 minutos y cancelación gratuita hasta 12 horas antes. Las sesiones por grupos tienen cupo limitado.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <ButtonLink variant="outline" href={catalogDocuments.thermal} data-astro-reload download>Descargar catálogo termal (PDF)</ButtonLink>
+      <ButtonLink variant="outline" href={routes.plans}>Ver opciones de primera visita</ButtonLink>
+    </div>
+  </section>
+</Site>

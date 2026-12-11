@@ -1,0 +1,42 @@
+---
+import { getImage } from 'astro:assets';
+import { sourceImage, type GalleryImage } from '../../content/wordpress-media';
+import { galleryWidths } from '../../content/gallery-layout';
+import SiteImage from './SiteImage.astro';
+
+interface Props {
+  images: readonly GalleryImage[];
+  columns?: 'two' | 'three';
+}
+
+const { images, columns = 'three' } = Astro.props;
+const gallery = await Promise.all(images.map(async ({ file, alt }) => {
+  const image = sourceImage(file);
+  const full = await getImage({ src: image, width: Math.min(1600, image.width), format: 'webp' });
+  return { image, alt, href: full.src, ratio: image.width / image.height };
+}));
+const compact = galleryWidths(gallery, 2);
+const wide = columns === 'two' ? compact : galleryWidths(gallery, 3);
+---
+
+<ul class="gallery" role="list">
+  {gallery.map(({ image, alt, href, ratio }, index) => {
+    const sizes = `(min-width: 44rem) ${Math.ceil(wide[index].share * (columns === 'two' ? 48 : 94))}vw, ${Math.ceil(compact[index].share * 96)}vw`;
+    return (
+      <li style={{ '--ratio': ratio, '--compact': compact[index].basis, '--wide': wide[index].basis }}>
+        <a href={href} aria-label={`Ver imagen: ${alt}`} data-astro-reload>
+          <SiteImage src={image} alt={alt} widths={[240, 360, 540, 720, 960, 1280]} sizes={sizes} />
+        </a>
+      </li>
+    );
+  })}
+</ul>
+<style>
+  .gallery { display: flex; flex-wrap: wrap; align-items: start; align-self: start; gap: var(--gallery-gap); }
+  .gallery li { flex: var(--ratio) 0 var(--compact); min-width: 0; }
+  .gallery a { display: block; border-radius: var(--radius-photo); }
+  .gallery :global(img) { border-radius: inherit; }
+  @media (min-width: 44rem) {
+    .gallery li { flex-basis: var(--wide); }
+  }
+</style>

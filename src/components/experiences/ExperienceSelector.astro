@@ -1,0 +1,88 @@
+---
+import { routes } from '../../config/site';
+import { getFeaturedExperiences } from '../../content/experience-catalog';
+import { archivePhoto } from '../../content/media-archive';
+import ArchivePhoto from '../ui/ArchivePhoto.astro';
+import ButtonLink from '../ui/ButtonLink.astro';
+import SiteImage from '../ui/SiteImage.astro';
+
+const experiences = await getFeaturedExperiences();
+const movement = archivePhoto('apertura', 'dsc00764');
+
+const choices: Record<string, { label: string; room: string; roomName: string } | undefined> = {
+  'terapia-de-contraste': { label: 'Contraste', room: 'sotano', roomName: 'Salón Misti' },
+  cuerpo: { label: 'Movimiento', room: 'piso_2', roomName: 'Salón Galeras' },
+  espiritu: { label: 'Terapias y talleres', room: 'piso_1', roomName: 'Consultorios de la casa' },
+};
+---
+
+<igni-panel-picker class="block" id="explorar">
+  <div class="choices" data-panel-controls role="group" aria-label="Elige una experiencia" hidden>
+    {experiences.map(({ id, data }) => (
+      <button type="button" aria-controls={`experiencia-${id}`} aria-pressed="false">
+        {choices[id]?.label ?? data.name}
+      </button>
+    ))}
+  </div>
+  <p class="sr-only" data-panel-status aria-live="polite"></p>
+  {experiences.map(({ id, data }, index) => {
+    const choice = choices[id];
+    return (
+      <article id={`experiencia-${id}`} class:list={['scene', { contrast: id === 'terapia-de-contraste' }]}>
+        <figure class="scene-media">
+          {id === 'cuerpo' ? (
+            <ArchivePhoto photo={movement} alt="Una clase de movimiento en Igni" sizes="(min-width: 51rem) 48vw, 94vw" class="scene-photo" />
+          ) : (
+            <SiteImage src={data.image} alt={data.imageAlt} widths={[380, 560, 750, 1000]}
+              sizes="(min-width: 51rem) 48vw, 94vw" avif priority={index === 0} class="scene-photo" />
+          )}
+        </figure>
+        <div class="scene-copy">
+          {choice && <a class="room-link eyebrow" href={`${routes.house}#${choice.room}`}>{choice.roomName} <span aria-hidden="true">↗</span></a>}
+          <h2 data-panel-title>{data.name}</h2>
+          <p class="text-muted">{data.summary}</p>
+          <ul class="scene-details" role="list">
+            {data.activities.map((activity) => <li>{activity}</li>)}
+          </ul>
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+            {id === 'terapia-de-contraste' ? (
+              <>
+                <ButtonLink href={routes.thermal}>Ver rituales y precios <span class="ml-2" aria-hidden="true">↗</span></ButtonLink>
+                <a class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={`/${id}/`}>Sobre el contraste</a>
+              </>
+            ) : (
+              <ButtonLink href={`/${id}/`}>Conocer la experiencia <span class="ml-2" aria-hidden="true">↗</span></ButtonLink>
+            )}
+          </div>
+        </div>
+      </article>
+    );
+  })}
+</igni-panel-picker>
+
+<style>
+  .choices { display: flex; flex-wrap: wrap; gap: .45rem; margin-block-end: .85rem; }
+  .choices button { min-height: 2.75rem; padding: .5rem .95rem; border: 1px solid var(--palette-line); border-radius: 999px; font-size: .9rem; font-weight: 650; cursor: pointer; }
+  .choices button[aria-pressed="true"] { background: var(--palette-brand); color: var(--palette-on-brand); border-color: var(--palette-brand); }
+  .choices button:hover:not([aria-pressed="true"]) { border-color: var(--palette-brand); }
+  .scene { display: grid; min-width: 0; margin-block-end: .85rem; background: var(--palette-surface); border-radius: var(--radius-photo); overflow: clip; }
+  .scene-media { position: relative; aspect-ratio: 1.55; background: var(--palette-line); }
+  .scene-media :global(.scene-photo) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+  .contrast :global(.scene-photo) { object-position: center 12%; }
+  .scene-copy { display: grid; align-content: center; justify-items: start; gap: .7rem; padding: clamp(1.15rem, 4vw, 3.6rem); }
+  .scene-copy h2 { font-size: clamp(2.15rem, 4.2vw, 4rem); }
+  .room-link { color: var(--palette-brand); text-decoration: underline; text-underline-offset: .24em; }
+  .scene-details { display: grid; gap: .18rem; margin-block: .15rem .45rem; padding-inline-start: 1.15rem; list-style: disc; font-size: .94rem; }
+  @media (min-width: 51rem) {
+    .scene { grid-template-columns: 1.1fr 1fr; }
+    .scene-media { aspect-ratio: 1.27; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .scene[data-panel-revealed] .scene-media { animation: scene-in 230ms ease-out both; }
+    @keyframes scene-in { from { opacity: .6; } }
+  }
+</style>
+
+<script>
+  import '../../browser/panel-picker';
+</script>

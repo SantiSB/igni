@@ -1,0 +1,33 @@
+---
+import PageHeading from '../../../../components/ui/PageHeading.astro';
+import { routes } from '../../../../config/site';
+import { archiveCollections, archiveDescription } from '../../../../content/media-archive';
+import Site from '../../../../layouts/Site.astro';
+---
+
+<Site metadata={{ title: 'Archivo de fotos y videos | Igni Wellness House', description: archiveDescription }}>
+  <PageHeading eyebrow="Comunidad" description={archiveDescription}>Archivo de <em>Igni.</em></PageHeading>
+
+  <section class="wrap section-after-heading" aria-labelledby="colecciones">
+    <div class="mb-6 flex flex-wrap items-baseline justify-between gap-3">
+      <h2 id="colecciones">Colecciones</h2>
+      <a class="py-2 font-semibold underline underline-offset-4" href={routes.community}>Volver a Comunidad</a>
+    </div>
+    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" role="list">
+      {archiveCollections.map(({ title, description, href, cover }) => (
+        <li>
+          <a class="group block h-full overflow-hidden rounded-lg border border-line bg-surface hover:border-ink" href={href}>
+            <img src={cover.poster} alt="" width={cover.width} height={cover.height}
+              loading="lazy" decoding="async" class="aspect-[5/3] w-full object-cover" />
+            <div class="p-5">
+              <h3 class="flex items-baseline justify-between gap-2">
+                <span>{title}</span><span aria-hidden="true">↗</span>
+              </h3>
+              <p class="mt-2 text-muted">{description}</p>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Site>

@@ -1,0 +1,11 @@
+---
+interface Props {
+  items: readonly string[];
+}
+
+const { items } = Astro.props;
+---
+
+<ul class="my-5 list-none divide-y divide-line border-y border-line" role="list">
+  {items.map((item) => <li class="py-3">{item}</li>)}
+</ul>

@@ -1,0 +1,18 @@
+---
+import { themes, themeStorageKey } from '../../browser/theme-preference';
+---
+
+<!-- Read the stored preference before CSS paints the first page. -->
+<script is:inline data-storage-key={themeStorageKey} data-themes={themes.join(' ')}>
+  try {
+    const script = document.currentScript;
+    if (script instanceof HTMLScriptElement && script.dataset.storageKey) {
+      const theme = localStorage.getItem(script.dataset.storageKey);
+      if (theme && script.dataset.themes?.split(' ').includes(theme)) {
+        document.documentElement.dataset.theme = theme;
+      }
+    }
+  } catch {
+    // CSS uses the system color scheme if storage is unavailable.
+  }
+</script>

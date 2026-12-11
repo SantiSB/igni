@@ -1,0 +1,24 @@
+---
+import HomeExperiences from '../components/home/HomeExperiences.astro';
+import HomeCommunity from '../components/home/HomeCommunity.astro';
+import HomeEditorial from '../components/home/HomeEditorial.astro';
+import HomeHero from '../components/home/HomeHero.astro';
+import HousePreview from '../components/home/HousePreview.astro';
+import JsonLd from '../components/seo/JsonLd.astro';
+import Site from '../layouts/Site.astro';
+import { localBusiness } from '../seo/structured-data';
+
+const metadata = {
+  title: 'Igni Wellness House | Sauna y bienestar en Bogotá',
+  description: 'Conoce Igni Wellness House en Chapinero Alto, Bogotá. Sauna, baño frío, yoga, pilates, terapias y encuentros en una misma casa.',
+};
+---
+
+<Site metadata={metadata}>
+  <JsonLd value={localBusiness} slot="head" />
+  <HomeHero />
+  <HomeExperiences />
+  <HousePreview />
+  <HomeCommunity />
+  <HomeEditorial />
+</Site>

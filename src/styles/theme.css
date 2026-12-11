@@ -1,0 +1,134 @@
+@custom-variant palette-dark {
+  &:where([data-theme="dark"]) { @slot; }
+  @media (prefers-color-scheme: dark) {
+    &:where(:not([data-theme])) { @slot; }
+  }
+}
+
+:root {
+  color-scheme: light;
+
+  --palette-canvas: #f8f4ed;
+  --palette-surface: #eee6d9;
+  --palette-ink: #252019;
+  --palette-muted: #65574a;
+  --palette-line: #d9cdbd;
+  --palette-brand: #6b3d28;
+  --palette-on-brand: #fff9ee;
+
+  @variant palette-dark {
+    color-scheme: dark;
+    --palette-canvas: #201b16;
+    --palette-surface: #2c241c;
+    --palette-ink: #f6ead9;
+    --palette-muted: #cbb9a8;
+    --palette-line: #504238;
+    --palette-brand: #e0a67f;
+    --palette-on-brand: #26190f;
+  }
+
+  --site-gutter: clamp(1.125rem, 4vw, 4rem);
+  --site-header-height: 4.55rem;
+  --section-space: clamp(3.5rem, 7vw, 7rem);
+
+  /* The image overlay stays dark so its foreground is legible in both themes. */
+  --palette-hero: #3e2a1a;
+  --palette-on-hero: #fff5e5;
+  --palette-hero-muted: #f0e1d2;
+  --palette-hero-action: #f3c49e;
+  --palette-hero-action-hover: #eacbac;
+  --palette-on-hero-action: #271c14;
+  --palette-hero-shadow: #19110b;
+  --palette-hero-accent: #f3c49e;
+  --hero-border: #fff5e57d;
+  --hero-shade-narrow: linear-gradient(0deg, #19110b 2%, #19110be8 23%, #19110b80 47%, transparent 74%);
+  --hero-shade-wide: linear-gradient(90deg, #19110be8, #19110b40 69%, transparent),
+    linear-gradient(0deg, #19110b 0%, #19110b8c 32%, transparent 70%);
+
+  --home-card-shade: linear-gradient(0deg, #150e0af5 0%, #150e0aba 33%, transparent 79%);
+  --home-stone: #f0e3d5;
+  --home-stone-ink: #342217;
+  --home-stone-accent: #633d28;
+  --home-stone-line: #97745e72;
+  --home-stone-selection: #e2ccb6;
+  --home-community: #2b1b13;
+  --home-visit: #dfc8b2;
+
+  @variant palette-dark {
+    --home-stone: #eadbca;
+    --home-visit: #d9bfa7;
+  }
+
+  --palette-opening: #38271e;
+  --palette-opening-glow: #6e4937;
+  --palette-opening-grain: #ffffff05;
+  --palette-opening-edge: #c89661;
+  --palette-opening-trim: #9e704e;
+  --palette-shadow: #17110c20;
+  --palette-whatsapp: #26634c;
+  --palette-on-whatsapp: #fff9ee;
+
+  --type-invitation: clamp(2.45rem, 14.6cqi, 7.25rem);
+  --type-hero: clamp(3rem, 7.25vw, 7.25rem);
+  --type-section: clamp(2.25rem, 4.8vw, 4.5rem);
+  --type-title: clamp(1.65rem, 2.85vw, 2.65rem);
+  --radius-photo: .2rem;
+  --gallery-gap: clamp(.5rem, 1.2vw, 1.1rem);
+  --duration-entrance: 720ms;
+  --duration-theme: 230ms;
+  --light-reflection: color-mix(in srgb, var(--palette-opening-edge) 36%, transparent);
+}
+
+@theme {
+  --color-*: initial;
+  --font-sans: "DM Sans Variable", system-ui, sans-serif;
+  --font-display: "Urbanist", system-ui, sans-serif;
+  --breakpoint-layout: 44rem;
+  --breakpoint-nav: 51rem;
+  --ease-reveal: cubic-bezier(.65, 0, .25, 1);
+}
+
+@theme inline {
+  --color-canvas: var(--palette-canvas);
+  --color-surface: var(--palette-surface);
+  --color-ink: var(--palette-ink);
+  --color-muted: var(--palette-muted);
+  --color-line: var(--palette-line);
+  --color-brand: var(--palette-brand);
+  --color-on-brand: var(--palette-on-brand);
+  --color-whatsapp: var(--palette-whatsapp);
+  --color-on-whatsapp: var(--palette-on-whatsapp);
+  --color-hero: var(--palette-hero);
+  --color-on-hero: var(--palette-on-hero);
+  --color-hero-muted: var(--palette-hero-muted);
+  --color-hero-action: var(--palette-hero-action);
+  --color-hero-action-hover: var(--palette-hero-action-hover);
+  --color-on-hero-action: var(--palette-on-hero-action);
+  --color-opening: var(--palette-opening);
+  --color-opening-glow: var(--palette-opening-glow);
+  --color-opening-grain: var(--palette-opening-grain);
+  --color-opening-edge: var(--palette-opening-edge);
+  --color-opening-trim: var(--palette-opening-trim);
+  --shadow-menu: 0 12px 28px var(--palette-shadow);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-theme-transition]::view-transition-old(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+
+  :root[data-theme-transition]::view-transition-new(root) {
+    animation: igni-theme-fade var(--duration-theme) ease-out both;
+    mix-blend-mode: normal;
+  }
+}
+
+@media (min-width: 51rem) {
+  :root { --site-header-height: 5.1rem; }
+}
+
+@keyframes igni-theme-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

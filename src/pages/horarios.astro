@@ -1,0 +1,18 @@
+---
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import PageHeading from '../components/ui/PageHeading.astro';
+import { locationLabel, routes, site, whatsappUrl } from '../config/site';
+import Site from '../layouts/Site.astro';
+
+const description = 'Consulta los horarios y cupos de sauna, baño frío, yoga y pilates con el equipo de Igni Wellness House.';
+const contact = `${whatsappUrl}?${new URLSearchParams({ text: 'Hola, Igni. Quiero consultar los horarios y cupos disponibles.' })}`;
+---
+
+<Site metadata={{ title: `Horarios | ${site.name}`, description }}>
+  <PageHeading eyebrow={locationLabel} description={description}>Horarios.</PageHeading>
+  <div class="wrap section-after-heading flex flex-wrap items-center gap-4">
+    <ButtonLink href={contact}>Consultar horarios por WhatsApp</ButtonLink>
+    <ButtonLink variant="outline" href={site.social.instagram}>Ver novedades en Instagram</ButtonLink>
+    <ButtonLink variant="outline" href={`${routes.archive}diciembre/`}>Ver la agenda pasada de diciembre</ButtonLink>
+  </div>
+</Site>

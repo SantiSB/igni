@@ -1,0 +1,2192 @@
+[
+  {
+    "group": "videos-de-igni",
+    "id": "3-palabras-igni",
+    "source": "3 palabras IGNI.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/videos-de-igni/3-palabras-igni.mp4",
+    "poster": "/media/archivo/videos-de-igni/3-palabras-igni-vista.webp"
+  },
+  {
+    "group": "videos-de-igni",
+    "id": "agenda-oct-1",
+    "source": "AGENDA OCT_1.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/videos-de-igni/agenda-oct-1.mp4",
+    "poster": "/media/archivo/videos-de-igni/agenda-oct-1-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00569",
+    "source": "Apertura/DSC00569.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00569.webp",
+    "poster": "/media/archivo/apertura/dsc00569-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00571",
+    "source": "Apertura/DSC00571.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00571.webp",
+    "poster": "/media/archivo/apertura/dsc00571-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00573",
+    "source": "Apertura/DSC00573.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00573.webp",
+    "poster": "/media/archivo/apertura/dsc00573-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00580",
+    "source": "Apertura/DSC00580.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00580.webp",
+    "poster": "/media/archivo/apertura/dsc00580-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00583",
+    "source": "Apertura/DSC00583.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00583.webp",
+    "poster": "/media/archivo/apertura/dsc00583-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00589",
+    "source": "Apertura/DSC00589.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00589.webp",
+    "poster": "/media/archivo/apertura/dsc00589-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00590",
+    "source": "Apertura/DSC00590.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00590.webp",
+    "poster": "/media/archivo/apertura/dsc00590-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00597",
+    "source": "Apertura/DSC00597.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00597.webp",
+    "poster": "/media/archivo/apertura/dsc00597-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00598",
+    "source": "Apertura/DSC00598.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00598.webp",
+    "poster": "/media/archivo/apertura/dsc00598-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00600",
+    "source": "Apertura/DSC00600.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00600.webp",
+    "poster": "/media/archivo/apertura/dsc00600-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00603",
+    "source": "Apertura/DSC00603.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00603.webp",
+    "poster": "/media/archivo/apertura/dsc00603-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00619",
+    "source": "Apertura/DSC00619.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00619.webp",
+    "poster": "/media/archivo/apertura/dsc00619-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00623",
+    "source": "Apertura/DSC00623.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00623.webp",
+    "poster": "/media/archivo/apertura/dsc00623-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00625",
+    "source": "Apertura/DSC00625.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00625.webp",
+    "poster": "/media/archivo/apertura/dsc00625-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00628",
+    "source": "Apertura/DSC00628.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00628.webp",
+    "poster": "/media/archivo/apertura/dsc00628-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00637",
+    "source": "Apertura/DSC00637.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00637.webp",
+    "poster": "/media/archivo/apertura/dsc00637-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00642",
+    "source": "Apertura/DSC00642.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00642.webp",
+    "poster": "/media/archivo/apertura/dsc00642-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00644",
+    "source": "Apertura/DSC00644.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00644.webp",
+    "poster": "/media/archivo/apertura/dsc00644-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00645",
+    "source": "Apertura/DSC00645.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00645.webp",
+    "poster": "/media/archivo/apertura/dsc00645-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00646",
+    "source": "Apertura/DSC00646.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00646.webp",
+    "poster": "/media/archivo/apertura/dsc00646-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00654",
+    "source": "Apertura/DSC00654.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00654.webp",
+    "poster": "/media/archivo/apertura/dsc00654-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00657",
+    "source": "Apertura/DSC00657.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00657.webp",
+    "poster": "/media/archivo/apertura/dsc00657-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00664",
+    "source": "Apertura/DSC00664.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00664.webp",
+    "poster": "/media/archivo/apertura/dsc00664-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00674",
+    "source": "Apertura/DSC00674.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00674.webp",
+    "poster": "/media/archivo/apertura/dsc00674-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00675",
+    "source": "Apertura/DSC00675.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00675.webp",
+    "poster": "/media/archivo/apertura/dsc00675-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00677",
+    "source": "Apertura/DSC00677.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00677.webp",
+    "poster": "/media/archivo/apertura/dsc00677-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00680",
+    "source": "Apertura/DSC00680.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/apertura/dsc00680.webp",
+    "poster": "/media/archivo/apertura/dsc00680-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00686",
+    "source": "Apertura/DSC00686.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00686.webp",
+    "poster": "/media/archivo/apertura/dsc00686-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00689",
+    "source": "Apertura/DSC00689.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00689.webp",
+    "poster": "/media/archivo/apertura/dsc00689-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00696",
+    "source": "Apertura/DSC00696.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00696.webp",
+    "poster": "/media/archivo/apertura/dsc00696-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00700",
+    "source": "Apertura/DSC00700.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00700.webp",
+    "poster": "/media/archivo/apertura/dsc00700-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00702",
+    "source": "Apertura/DSC00702.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00702.webp",
+    "poster": "/media/archivo/apertura/dsc00702-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00703",
+    "source": "Apertura/DSC00703.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00703.webp",
+    "poster": "/media/archivo/apertura/dsc00703-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00705",
+    "source": "Apertura/DSC00705.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00705.webp",
+    "poster": "/media/archivo/apertura/dsc00705-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00710",
+    "source": "Apertura/DSC00710.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00710.webp",
+    "poster": "/media/archivo/apertura/dsc00710-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00721",
+    "source": "Apertura/DSC00721.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00721.webp",
+    "poster": "/media/archivo/apertura/dsc00721-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00727",
+    "source": "Apertura/DSC00727.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00727.webp",
+    "poster": "/media/archivo/apertura/dsc00727-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00730",
+    "source": "Apertura/DSC00730.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00730.webp",
+    "poster": "/media/archivo/apertura/dsc00730-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00733",
+    "source": "Apertura/DSC00733.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00733.webp",
+    "poster": "/media/archivo/apertura/dsc00733-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00738",
+    "source": "Apertura/DSC00738.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00738.webp",
+    "poster": "/media/archivo/apertura/dsc00738-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00741",
+    "source": "Apertura/DSC00741.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00741.webp",
+    "poster": "/media/archivo/apertura/dsc00741-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00746",
+    "source": "Apertura/DSC00746.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00746.webp",
+    "poster": "/media/archivo/apertura/dsc00746-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00764",
+    "source": "Apertura/DSC00764.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00764.webp",
+    "poster": "/media/archivo/apertura/dsc00764-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00766",
+    "source": "Apertura/DSC00766.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00766.webp",
+    "poster": "/media/archivo/apertura/dsc00766-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00767",
+    "source": "Apertura/DSC00767.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00767.webp",
+    "poster": "/media/archivo/apertura/dsc00767-vista.webp"
+  },
+  {
+    "group": "apertura",
+    "id": "dsc00769",
+    "source": "Apertura/DSC00769.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/apertura/dsc00769.webp",
+    "poster": "/media/archivo/apertura/dsc00769-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "coming-soon-3",
+    "source": "COLOMBIATECH WEEK/COMING SOON_3.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/colombiatech-week/coming-soon-3.mp4",
+    "poster": "/media/archivo/colombiatech-week/coming-soon-3-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-11",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-11.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-11.webp",
+    "poster": "/media/archivo/colombiatech-week/1-11-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-16",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-16.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-16.webp",
+    "poster": "/media/archivo/colombiatech-week/1-16-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-17",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-17.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-17.webp",
+    "poster": "/media/archivo/colombiatech-week/1-17-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-19",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-19.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-19.webp",
+    "poster": "/media/archivo/colombiatech-week/1-19-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-21",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-21.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-21.webp",
+    "poster": "/media/archivo/colombiatech-week/1-21-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-22",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-22.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-22.webp",
+    "poster": "/media/archivo/colombiatech-week/1-22-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-24",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-24.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-24.webp",
+    "poster": "/media/archivo/colombiatech-week/1-24-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-27",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-27.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-27.webp",
+    "poster": "/media/archivo/colombiatech-week/1-27-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-28",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-28.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-28.webp",
+    "poster": "/media/archivo/colombiatech-week/1-28-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-31",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-31.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-31.webp",
+    "poster": "/media/archivo/colombiatech-week/1-31-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-32",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-32.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-32.webp",
+    "poster": "/media/archivo/colombiatech-week/1-32-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-35",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-35.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-35.webp",
+    "poster": "/media/archivo/colombiatech-week/1-35-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-37",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-37.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-37.webp",
+    "poster": "/media/archivo/colombiatech-week/1-37-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-39",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-39.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-39.webp",
+    "poster": "/media/archivo/colombiatech-week/1-39-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-40",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-40.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/colombiatech-week/1-40.webp",
+    "poster": "/media/archivo/colombiatech-week/1-40-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-41",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-41.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-41.webp",
+    "poster": "/media/archivo/colombiatech-week/1-41-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-42",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-42.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-42.webp",
+    "poster": "/media/archivo/colombiatech-week/1-42-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-43",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-43.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-43.webp",
+    "poster": "/media/archivo/colombiatech-week/1-43-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-46",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-46.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-46.webp",
+    "poster": "/media/archivo/colombiatech-week/1-46-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-49",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-49.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-49.webp",
+    "poster": "/media/archivo/colombiatech-week/1-49-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-5",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-5.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-5.webp",
+    "poster": "/media/archivo/colombiatech-week/1-5-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-50",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-50.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-50.webp",
+    "poster": "/media/archivo/colombiatech-week/1-50-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-51",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-51.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-51.webp",
+    "poster": "/media/archivo/colombiatech-week/1-51-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-54",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-54.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-54.webp",
+    "poster": "/media/archivo/colombiatech-week/1-54-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-55",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-55.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-55.webp",
+    "poster": "/media/archivo/colombiatech-week/1-55-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "1-7",
+    "source": "COLOMBIATECH WEEK/FOTOS/1-7.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/colombiatech-week/1-7.webp",
+    "poster": "/media/archivo/colombiatech-week/1-7-vista.webp"
+  },
+  {
+    "group": "colombiatech-week",
+    "id": "recap",
+    "source": "COLOMBIATECH WEEK/recap.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/colombiatech-week/recap.mp4",
+    "poster": "/media/archivo/colombiatech-week/recap-vista.webp"
+  },
+  {
+    "group": "diciembre",
+    "id": "eventos-1",
+    "source": "DICIEMBRE/Eventos 1.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/diciembre/eventos-1.mp4",
+    "poster": "/media/archivo/diciembre/eventos-1-vista.webp"
+  },
+  {
+    "group": "diciembre",
+    "id": "semana-de-prueba-4",
+    "source": "DICIEMBRE/semana de prueba_4.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/diciembre/semana-de-prueba-4.mp4",
+    "poster": "/media/archivo/diciembre/semana-de-prueba-4-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00007",
+    "source": "FOTOS/BRN00007.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00007.webp",
+    "poster": "/media/archivo/la-casa/brn00007-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00008",
+    "source": "FOTOS/BRN00008.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00008.webp",
+    "poster": "/media/archivo/la-casa/brn00008-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00009",
+    "source": "FOTOS/BRN00009.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00009.webp",
+    "poster": "/media/archivo/la-casa/brn00009-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00018",
+    "source": "FOTOS/BRN00018.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00018.webp",
+    "poster": "/media/archivo/la-casa/brn00018-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00020",
+    "source": "FOTOS/BRN00020.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00020.webp",
+    "poster": "/media/archivo/la-casa/brn00020-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00022",
+    "source": "FOTOS/BRN00022.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00022.webp",
+    "poster": "/media/archivo/la-casa/brn00022-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00029",
+    "source": "FOTOS/BRN00029.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00029.webp",
+    "poster": "/media/archivo/la-casa/brn00029-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00034",
+    "source": "FOTOS/BRN00034.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00034.webp",
+    "poster": "/media/archivo/la-casa/brn00034-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00036",
+    "source": "FOTOS/BRN00036.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00036.webp",
+    "poster": "/media/archivo/la-casa/brn00036-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00037",
+    "source": "FOTOS/BRN00037.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00037.webp",
+    "poster": "/media/archivo/la-casa/brn00037-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00038",
+    "source": "FOTOS/BRN00038.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00038.webp",
+    "poster": "/media/archivo/la-casa/brn00038-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00042",
+    "source": "FOTOS/BRN00042.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00042.webp",
+    "poster": "/media/archivo/la-casa/brn00042-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00044",
+    "source": "FOTOS/BRN00044.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00044.webp",
+    "poster": "/media/archivo/la-casa/brn00044-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00046",
+    "source": "FOTOS/BRN00046.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00046.webp",
+    "poster": "/media/archivo/la-casa/brn00046-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00063",
+    "source": "FOTOS/BRN00063.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00063.webp",
+    "poster": "/media/archivo/la-casa/brn00063-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00064",
+    "source": "FOTOS/BRN00064.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00064.webp",
+    "poster": "/media/archivo/la-casa/brn00064-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00066",
+    "source": "FOTOS/BRN00066.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00066.webp",
+    "poster": "/media/archivo/la-casa/brn00066-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00067",
+    "source": "FOTOS/BRN00067.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00067.webp",
+    "poster": "/media/archivo/la-casa/brn00067-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00073",
+    "source": "FOTOS/BRN00073.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00073.webp",
+    "poster": "/media/archivo/la-casa/brn00073-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00075",
+    "source": "FOTOS/BRN00075.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00075.webp",
+    "poster": "/media/archivo/la-casa/brn00075-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00085",
+    "source": "FOTOS/BRN00085.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00085.webp",
+    "poster": "/media/archivo/la-casa/brn00085-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00087",
+    "source": "FOTOS/BRN00087.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00087.webp",
+    "poster": "/media/archivo/la-casa/brn00087-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00093",
+    "source": "FOTOS/BRN00093.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00093.webp",
+    "poster": "/media/archivo/la-casa/brn00093-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00100",
+    "source": "FOTOS/BRN00100.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00100.webp",
+    "poster": "/media/archivo/la-casa/brn00100-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00102",
+    "source": "FOTOS/BRN00102.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00102.webp",
+    "poster": "/media/archivo/la-casa/brn00102-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00104",
+    "source": "FOTOS/BRN00104.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00104.webp",
+    "poster": "/media/archivo/la-casa/brn00104-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00105",
+    "source": "FOTOS/BRN00105.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00105.webp",
+    "poster": "/media/archivo/la-casa/brn00105-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00106",
+    "source": "FOTOS/BRN00106.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00106.webp",
+    "poster": "/media/archivo/la-casa/brn00106-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00108",
+    "source": "FOTOS/BRN00108.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00108.webp",
+    "poster": "/media/archivo/la-casa/brn00108-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00111",
+    "source": "FOTOS/BRN00111.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00111.webp",
+    "poster": "/media/archivo/la-casa/brn00111-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00118",
+    "source": "FOTOS/BRN00118.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00118.webp",
+    "poster": "/media/archivo/la-casa/brn00118-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00120",
+    "source": "FOTOS/BRN00120.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00120.webp",
+    "poster": "/media/archivo/la-casa/brn00120-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00121",
+    "source": "FOTOS/BRN00121.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00121.webp",
+    "poster": "/media/archivo/la-casa/brn00121-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00134",
+    "source": "FOTOS/BRN00134.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00134.webp",
+    "poster": "/media/archivo/la-casa/brn00134-vista.webp"
+  },
+  {
+    "group": "la-casa",
+    "id": "brn00140",
+    "source": "FOTOS/BRN00140.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/la-casa/brn00140.webp",
+    "poster": "/media/archivo/la-casa/brn00140-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-10",
+    "source": "La Cocha/clips_10.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-10.mp4",
+    "poster": "/media/archivo/la-cocha/clips-10-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-12",
+    "source": "La Cocha/clips_12.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-12.mp4",
+    "poster": "/media/archivo/la-cocha/clips-12-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-14",
+    "source": "La Cocha/clips_14.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-14.mp4",
+    "poster": "/media/archivo/la-cocha/clips-14-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-17",
+    "source": "La Cocha/clips_17.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-17.mp4",
+    "poster": "/media/archivo/la-cocha/clips-17-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-19",
+    "source": "La Cocha/clips_19.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-19.mp4",
+    "poster": "/media/archivo/la-cocha/clips-19-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-2",
+    "source": "La Cocha/clips_2.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-2.mp4",
+    "poster": "/media/archivo/la-cocha/clips-2-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-22",
+    "source": "La Cocha/clips_22.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-22.mp4",
+    "poster": "/media/archivo/la-cocha/clips-22-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-23",
+    "source": "La Cocha/clips_23.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-23.mp4",
+    "poster": "/media/archivo/la-cocha/clips-23-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-24",
+    "source": "La Cocha/clips_24.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-24.mp4",
+    "poster": "/media/archivo/la-cocha/clips-24-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-28",
+    "source": "La Cocha/clips_28.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-28.mp4",
+    "poster": "/media/archivo/la-cocha/clips-28-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-30",
+    "source": "La Cocha/clips_30.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-30.mp4",
+    "poster": "/media/archivo/la-cocha/clips-30-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-31",
+    "source": "La Cocha/clips_31.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-31.mp4",
+    "poster": "/media/archivo/la-cocha/clips-31-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-32",
+    "source": "La Cocha/clips_32.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-32.mp4",
+    "poster": "/media/archivo/la-cocha/clips-32-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-33",
+    "source": "La Cocha/clips_33.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-33.mp4",
+    "poster": "/media/archivo/la-cocha/clips-33-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-34",
+    "source": "La Cocha/clips_34.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-34.mp4",
+    "poster": "/media/archivo/la-cocha/clips-34-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-35",
+    "source": "La Cocha/clips_35.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-35.mp4",
+    "poster": "/media/archivo/la-cocha/clips-35-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-4",
+    "source": "La Cocha/clips_4.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-4.mp4",
+    "poster": "/media/archivo/la-cocha/clips-4-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-5",
+    "source": "La Cocha/clips_5.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-5.mp4",
+    "poster": "/media/archivo/la-cocha/clips-5-vista.webp"
+  },
+  {
+    "group": "la-cocha",
+    "id": "clips-7",
+    "source": "La Cocha/clips_7.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/la-cocha/clips-7.mp4",
+    "poster": "/media/archivo/la-cocha/clips-7-vista.webp"
+  },
+  {
+    "group": "videos-de-igni",
+    "id": "pov-2",
+    "source": "POV_2.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/videos-de-igni/pov-2.mp4",
+    "poster": "/media/archivo/videos-de-igni/pov-2-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-10",
+    "source": "SOUND SCAPE/06-12-2026-JY-10.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-10.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-10-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-16",
+    "source": "SOUND SCAPE/06-12-2026-JY-16.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-16.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-16-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-17",
+    "source": "SOUND SCAPE/06-12-2026-JY-17.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-17.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-17-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-18",
+    "source": "SOUND SCAPE/06-12-2026-JY-18.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-18.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-18-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-20",
+    "source": "SOUND SCAPE/06-12-2026-JY-20.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-20.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-20-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-25",
+    "source": "SOUND SCAPE/06-12-2026-JY-25.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-25.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-25-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-26",
+    "source": "SOUND SCAPE/06-12-2026-JY-26.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-26.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-26-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-27",
+    "source": "SOUND SCAPE/06-12-2026-JY-27.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-27.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-27-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-28",
+    "source": "SOUND SCAPE/06-12-2026-JY-28.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-28.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-28-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-29",
+    "source": "SOUND SCAPE/06-12-2026-JY-29.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-29.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-29-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-3",
+    "source": "SOUND SCAPE/06-12-2026-JY-3.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-3.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-3-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-33",
+    "source": "SOUND SCAPE/06-12-2026-JY-33.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-33.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-33-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-37",
+    "source": "SOUND SCAPE/06-12-2026-JY-37.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-37.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-37-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-40",
+    "source": "SOUND SCAPE/06-12-2026-JY-40.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-40.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-40-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-41",
+    "source": "SOUND SCAPE/06-12-2026-JY-41.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-41.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-41-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-42",
+    "source": "SOUND SCAPE/06-12-2026-JY-42.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-42.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-42-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-43",
+    "source": "SOUND SCAPE/06-12-2026-JY-43.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-43.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-43-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-44",
+    "source": "SOUND SCAPE/06-12-2026-JY-44.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-44.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-44-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-45",
+    "source": "SOUND SCAPE/06-12-2026-JY-45.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-45.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-45-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-47",
+    "source": "SOUND SCAPE/06-12-2026-JY-47.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-47.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-47-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-50",
+    "source": "SOUND SCAPE/06-12-2026-JY-50.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-50.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-50-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-51",
+    "source": "SOUND SCAPE/06-12-2026-JY-51.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-51.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-51-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-52",
+    "source": "SOUND SCAPE/06-12-2026-JY-52.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-52.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-52-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-54",
+    "source": "SOUND SCAPE/06-12-2026-JY-54.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-54.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-54-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-58",
+    "source": "SOUND SCAPE/06-12-2026-JY-58.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-58.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-58-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-59",
+    "source": "SOUND SCAPE/06-12-2026-JY-59.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-59.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-59-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-63",
+    "source": "SOUND SCAPE/06-12-2026-JY-63.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-63.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-63-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-64",
+    "source": "SOUND SCAPE/06-12-2026-JY-64.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-64.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-64-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-7",
+    "source": "SOUND SCAPE/06-12-2026-JY-7.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-7.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-7-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy-8",
+    "source": "SOUND SCAPE/06-12-2026-JY-8.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy-8.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-8-vista.webp"
+  },
+  {
+    "group": "sound-scape",
+    "id": "06-12-2026-jy",
+    "source": "SOUND SCAPE/06-12-2026-JY.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/sound-scape/06-12-2026-jy.webp",
+    "poster": "/media/archivo/sound-scape/06-12-2026-jy-vista.webp"
+  },
+  {
+    "group": "videos-de-igni",
+    "id": "gong",
+    "source": "gong.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/videos-de-igni/gong.mp4",
+    "poster": "/media/archivo/videos-de-igni/gong-vista.webp"
+  },
+  {
+    "group": "videos-de-igni",
+    "id": "ron",
+    "source": "ron.mp4",
+    "kind": "video",
+    "width": 440,
+    "height": 782,
+    "src": "/media/archivo/videos-de-igni/ron.mp4",
+    "poster": "/media/archivo/videos-de-igni/ron-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur01997",
+    "source": "NOVIEMBRE/FOTOS/BUR01997.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur01997.webp",
+    "poster": "/media/archivo/noviembre/bur01997-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur01999",
+    "source": "NOVIEMBRE/FOTOS/BUR01999.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur01999.webp",
+    "poster": "/media/archivo/noviembre/bur01999-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02001",
+    "source": "NOVIEMBRE/FOTOS/BUR02001.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02001.webp",
+    "poster": "/media/archivo/noviembre/bur02001-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02002",
+    "source": "NOVIEMBRE/FOTOS/BUR02002.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/noviembre/bur02002.webp",
+    "poster": "/media/archivo/noviembre/bur02002-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02003",
+    "source": "NOVIEMBRE/FOTOS/BUR02003.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/noviembre/bur02003.webp",
+    "poster": "/media/archivo/noviembre/bur02003-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02004",
+    "source": "NOVIEMBRE/FOTOS/BUR02004.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/noviembre/bur02004.webp",
+    "poster": "/media/archivo/noviembre/bur02004-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02006",
+    "source": "NOVIEMBRE/FOTOS/BUR02006.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02006.webp",
+    "poster": "/media/archivo/noviembre/bur02006-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02007",
+    "source": "NOVIEMBRE/FOTOS/BUR02007.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02007.webp",
+    "poster": "/media/archivo/noviembre/bur02007-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02008",
+    "source": "NOVIEMBRE/FOTOS/BUR02008.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/noviembre/bur02008.webp",
+    "poster": "/media/archivo/noviembre/bur02008-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02010",
+    "source": "NOVIEMBRE/FOTOS/BUR02010.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/noviembre/bur02010.webp",
+    "poster": "/media/archivo/noviembre/bur02010-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02012",
+    "source": "NOVIEMBRE/FOTOS/BUR02012.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02012.webp",
+    "poster": "/media/archivo/noviembre/bur02012-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02018",
+    "source": "NOVIEMBRE/FOTOS/BUR02018.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02018.webp",
+    "poster": "/media/archivo/noviembre/bur02018-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02019",
+    "source": "NOVIEMBRE/FOTOS/BUR02019.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02019.webp",
+    "poster": "/media/archivo/noviembre/bur02019-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02028",
+    "source": "NOVIEMBRE/FOTOS/BUR02028.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02028.webp",
+    "poster": "/media/archivo/noviembre/bur02028-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02033",
+    "source": "NOVIEMBRE/FOTOS/BUR02033.jpg",
+    "kind": "photo",
+    "width": 1600,
+    "height": 1067,
+    "src": "/media/archivo/noviembre/bur02033.webp",
+    "poster": "/media/archivo/noviembre/bur02033-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02035",
+    "source": "NOVIEMBRE/FOTOS/BUR02035.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02035.webp",
+    "poster": "/media/archivo/noviembre/bur02035-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02037",
+    "source": "NOVIEMBRE/FOTOS/BUR02037.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02037.webp",
+    "poster": "/media/archivo/noviembre/bur02037-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02040",
+    "source": "NOVIEMBRE/FOTOS/BUR02040.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02040.webp",
+    "poster": "/media/archivo/noviembre/bur02040-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02042",
+    "source": "NOVIEMBRE/FOTOS/BUR02042.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02042.webp",
+    "poster": "/media/archivo/noviembre/bur02042-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02044",
+    "source": "NOVIEMBRE/FOTOS/BUR02044.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02044.webp",
+    "poster": "/media/archivo/noviembre/bur02044-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02048",
+    "source": "NOVIEMBRE/FOTOS/BUR02048.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02048.webp",
+    "poster": "/media/archivo/noviembre/bur02048-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02050",
+    "source": "NOVIEMBRE/FOTOS/BUR02050.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02050.webp",
+    "poster": "/media/archivo/noviembre/bur02050-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02052",
+    "source": "NOVIEMBRE/FOTOS/BUR02052.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02052.webp",
+    "poster": "/media/archivo/noviembre/bur02052-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02055",
+    "source": "NOVIEMBRE/FOTOS/BUR02055.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02055.webp",
+    "poster": "/media/archivo/noviembre/bur02055-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02056",
+    "source": "NOVIEMBRE/FOTOS/BUR02056.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02056.webp",
+    "poster": "/media/archivo/noviembre/bur02056-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02059",
+    "source": "NOVIEMBRE/FOTOS/BUR02059.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02059.webp",
+    "poster": "/media/archivo/noviembre/bur02059-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02060",
+    "source": "NOVIEMBRE/FOTOS/BUR02060.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02060.webp",
+    "poster": "/media/archivo/noviembre/bur02060-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02062",
+    "source": "NOVIEMBRE/FOTOS/BUR02062.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02062.webp",
+    "poster": "/media/archivo/noviembre/bur02062-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02065",
+    "source": "NOVIEMBRE/FOTOS/BUR02065.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02065.webp",
+    "poster": "/media/archivo/noviembre/bur02065-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02067",
+    "source": "NOVIEMBRE/FOTOS/BUR02067.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02067.webp",
+    "poster": "/media/archivo/noviembre/bur02067-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02070",
+    "source": "NOVIEMBRE/FOTOS/BUR02070.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02070.webp",
+    "poster": "/media/archivo/noviembre/bur02070-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02071",
+    "source": "NOVIEMBRE/FOTOS/BUR02071.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02071.webp",
+    "poster": "/media/archivo/noviembre/bur02071-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02074",
+    "source": "NOVIEMBRE/FOTOS/BUR02074.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02074.webp",
+    "poster": "/media/archivo/noviembre/bur02074-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02077",
+    "source": "NOVIEMBRE/FOTOS/BUR02077.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02077.webp",
+    "poster": "/media/archivo/noviembre/bur02077-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02079",
+    "source": "NOVIEMBRE/FOTOS/BUR02079.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02079.webp",
+    "poster": "/media/archivo/noviembre/bur02079-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02084",
+    "source": "NOVIEMBRE/FOTOS/BUR02084.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02084.webp",
+    "poster": "/media/archivo/noviembre/bur02084-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02089",
+    "source": "NOVIEMBRE/FOTOS/BUR02089.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02089.webp",
+    "poster": "/media/archivo/noviembre/bur02089-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02095",
+    "source": "NOVIEMBRE/FOTOS/BUR02095.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02095.webp",
+    "poster": "/media/archivo/noviembre/bur02095-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02096",
+    "source": "NOVIEMBRE/FOTOS/BUR02096.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02096.webp",
+    "poster": "/media/archivo/noviembre/bur02096-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02102",
+    "source": "NOVIEMBRE/FOTOS/BUR02102.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02102.webp",
+    "poster": "/media/archivo/noviembre/bur02102-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02105",
+    "source": "NOVIEMBRE/FOTOS/BUR02105.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02105.webp",
+    "poster": "/media/archivo/noviembre/bur02105-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02106",
+    "source": "NOVIEMBRE/FOTOS/BUR02106.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02106.webp",
+    "poster": "/media/archivo/noviembre/bur02106-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02107",
+    "source": "NOVIEMBRE/FOTOS/BUR02107.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02107.webp",
+    "poster": "/media/archivo/noviembre/bur02107-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02110",
+    "source": "NOVIEMBRE/FOTOS/BUR02110.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02110.webp",
+    "poster": "/media/archivo/noviembre/bur02110-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02112",
+    "source": "NOVIEMBRE/FOTOS/BUR02112.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02112.webp",
+    "poster": "/media/archivo/noviembre/bur02112-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02113",
+    "source": "NOVIEMBRE/FOTOS/BUR02113.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02113.webp",
+    "poster": "/media/archivo/noviembre/bur02113-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02115",
+    "source": "NOVIEMBRE/FOTOS/BUR02115.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02115.webp",
+    "poster": "/media/archivo/noviembre/bur02115-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02116",
+    "source": "NOVIEMBRE/FOTOS/BUR02116.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02116.webp",
+    "poster": "/media/archivo/noviembre/bur02116-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02126",
+    "source": "NOVIEMBRE/FOTOS/BUR02126.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02126.webp",
+    "poster": "/media/archivo/noviembre/bur02126-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02128",
+    "source": "NOVIEMBRE/FOTOS/BUR02128.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02128.webp",
+    "poster": "/media/archivo/noviembre/bur02128-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02130",
+    "source": "NOVIEMBRE/FOTOS/BUR02130.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02130.webp",
+    "poster": "/media/archivo/noviembre/bur02130-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02131",
+    "source": "NOVIEMBRE/FOTOS/BUR02131.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02131.webp",
+    "poster": "/media/archivo/noviembre/bur02131-vista.webp"
+  },
+  {
+    "group": "noviembre",
+    "id": "bur02141",
+    "source": "NOVIEMBRE/FOTOS/BUR02141.jpg",
+    "kind": "photo",
+    "width": 1067,
+    "height": 1600,
+    "src": "/media/archivo/noviembre/bur02141.webp",
+    "poster": "/media/archivo/noviembre/bur02141-vista.webp"
+  }
+]

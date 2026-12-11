@@ -1,0 +1,74 @@
+---
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import ContactPanel from '../components/ui/ContactPanel.astro';
+import FeatureGrid from '../components/ui/FeatureGrid.astro';
+import MediaGallery from '../components/ui/MediaGallery.astro';
+import PageHeading from '../components/ui/PageHeading.astro';
+import SiteImage from '../components/ui/SiteImage.astro';
+import { routes } from '../config/site';
+import { originBenefits, originQuestions } from '../content/origin-membership';
+import { sourceImage } from '../content/wordpress-media';
+import Site from '../layouts/Site.astro';
+
+const description = 'Conoce los cinco rituales de Origen, la membresía de Igni que reúne contraste térmico, psicología, cuidado físico, talleres y comunidad.';
+const introductionImages = [
+  { file: 'Igni_Espacios12.png', alt: 'Visualización de la casa de Igni' },
+  { file: 'Espacio_2_Zenti.jpg', alt: 'Vista de proyecto de los espacios de Igni' },
+];
+const differences = [
+  { title: 'Una casa para distintas prácticas', description: 'Contraste térmico, movimiento, cuidado individual y encuentros en Chapinero Alto.' },
+  { title: 'Un plan combinado', description: 'Relaciona el descanso, la recuperación, la salud emocional y el aprendizaje en una práctica regular.' },
+  { title: 'Una comunidad que acompaña', description: 'Encuentros para compartir la práctica con otras personas.' },
+  { title: 'Constancia mes a mes', description: 'La membresía reúne servicios que también pueden consultarse por separado.' },
+];
+---
+
+<Site metadata={{ title: 'Membresía Origen | Igni Wellness House', description }}>
+  <PageHeading eyebrow="Comunidad fundadora" description="Contraste térmico, cuidado individual, talleres y encuentros de comunidad en la misma casa.">
+    Origen.
+  </PageHeading>
+  <section class="wrap section-after-heading split-layout items-center" aria-labelledby="origen-historia">
+    <div>
+      <h2 class="mb-4" id="origen-historia">Un retorno al centro</h2>
+      <p class="mb-4 text-muted">Origen nació como una invitación para formar parte de la comunidad fundadora de Igni. Su propuesta reúne el cuidado del cuerpo, la mente y la energía en un solo lugar.</p>
+      <p class="text-muted">Consulta con el equipo los cupos y condiciones de vinculación vigentes.</p>
+      <ButtonLink class="mt-5" href={routes.memberships} variant="outline">Ver membresías 2027</ButtonLink>
+    </div>
+    <MediaGallery images={introductionImages} columns="two" />
+  </section>
+  <section class="wrap section-after-heading" aria-labelledby="incluye">
+    <h2 id="incluye" class="mb-5">Cinco rituales en una casa</h2>
+    <p class="mb-6 max-w-[65ch] text-muted">Esta es la distribución mensual descrita en la ficha de lanzamiento de Origen. El catálogo general publicó una combinación distinta. Confirma con Igni qué incluye la membresía disponible.</p>
+    <ul role="list" class="grid gap-5 layout:grid-cols-2 xl:grid-cols-3">
+      {originBenefits.map(({ title, frequency, description, image }) => {
+        const source = sourceImage(image.file);
+        return (
+          <li class="overflow-hidden rounded-lg border border-line">
+            <SiteImage src={source} alt={image.alt} widths={[320, 480, 640, 800]} sizes="(min-width: 80rem) min(30vw, 29rem), (min-width: 44rem) 45vw, 94vw" />
+            <div class="p-5">
+              <h3>{title}</h3>
+              <p class="mt-2 mb-3 font-semibold text-brand">{frequency}</p>
+              <p class="text-muted">{description}</p>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+  <section class="wrap section-after-heading" aria-labelledby="diferencias">
+    <h2 class="mb-6" id="diferencias">Lo que hace diferente a Origen</h2>
+    <FeatureGrid items={differences} />
+  </section>
+  <section class="wrap section-after-heading" aria-labelledby="preguntas">
+    <h2 class="mb-5" id="preguntas">Preguntas frecuentes</h2>
+    <div class="max-w-[72ch] divide-y divide-line border-y border-line">
+      {originQuestions.map(({ question, answer }) => (
+        <details class="group px-1">
+          <summary class="min-h-11 cursor-pointer py-4 font-semibold">{question}</summary>
+          <p class="pb-5 text-muted">{answer}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+  <ContactPanel title="Sostener el proceso lo transforma todo" description="Elige una práctica que puedas sostener con intención y pregunta por las condiciones actuales de Origen." label="Quiero conocer Origen" />
+</Site>

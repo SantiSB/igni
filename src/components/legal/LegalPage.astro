@@ -1,0 +1,32 @@
+---
+import { getEntry, render } from 'astro:content';
+import { catalogDocuments } from '../../content/catalog-2027';
+import Site from '../../layouts/Site.astro';
+import ButtonLink from '../ui/ButtonLink.astro';
+import EditorialCopy from '../ui/EditorialCopy.astro';
+import PageHeading from '../ui/PageHeading.astro';
+
+interface Props {
+  documentId: 'terminos-y-condiciones' | 'tratamiento-de-datos-personales';
+}
+
+const { documentId } = Astro.props;
+const entry = await getEntry('legal', documentId);
+if (!entry) throw new Error(`Falta el documento legal: ${documentId}`);
+const { title, description } = entry.data;
+const { Content } = await render(entry);
+---
+
+<Site metadata={{ title: `${title} | Igni Wellness House`, description }}>
+  <PageHeading eyebrow="Información legal" description={description}>{title}</PageHeading>
+  <article class="wrap section-after-heading">
+    {documentId === 'tratamiento-de-datos-personales' && (
+      <ButtonLink variant="outline" href={catalogDocuments.privacy} data-astro-reload download>
+        Descargar la política de datos (PDF)
+      </ButtonLink>
+    )}
+    <EditorialCopy>
+      <Content />
+    </EditorialCopy>
+  </article>
+</Site>

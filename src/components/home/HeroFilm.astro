@@ -1,0 +1,28 @@
+---
+import { houseFilm } from '../../content/films';
+---
+<a class="film-link" href={houseFilm.src} data-house-film={houseFilm.label} data-astro-reload>
+  <span aria-hidden="true">▶</span> Ver la casa
+</a>
+
+<style>
+  .film-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    min-block-size: 2.75rem;
+    font-weight: 650;
+    text-underline-offset: .3em;
+  }
+  .film-link:hover { text-decoration: underline; }
+  .film-link:focus-visible { outline-color: var(--palette-on-hero); }
+  .film-link span {
+    display: grid;
+    place-items: center;
+    width: 1.85rem;
+    aspect-ratio: 1;
+    border: 1px solid var(--hero-border);
+    border-radius: 50%;
+    font-size: .65rem;
+  }
+</style>

@@ -1,0 +1,79 @@
+---
+import { routes } from '../../config/site';
+import { catalogDocuments, catalogInquiry, formatCatalogPrice } from '../../content/catalog-2027';
+import { membershipPlans, membershipTerms } from '../../content/memberships';
+import ButtonLink from '../ui/ButtonLink.astro';
+---
+
+<section class="wrap catalog scroll-mt-6 py-[clamp(2.25rem,6vw,5.25rem)]" id="membresia" aria-labelledby="planes">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <h2 id="planes">Compara los planes 2027.</h2>
+    <fieldset class="terms">
+      <legend class="sr-only">Plazo de la membresía</legend>
+      {membershipTerms.map(({ label, months }) => (
+        <label>
+          <input class="sr-only" type="radio" name="membership-term" value={months} checked={months === 1} />
+          <span>{label}</span>
+        </label>
+      ))}
+    </fieldset>
+  </div>
+  <p class="mt-4 mb-6 max-w-[68ch] text-muted">Precios en pesos colombianos, con IVA incluido. El plan mensual no tiene permanencia. Los demás plazos se pagan por anticipado.</p>
+
+  <div class="plans">
+    {membershipPlans.map((plan) => (
+      <article class="plan">
+        <h3>{plan.name}</h3>
+        <div class="rates">
+          {membershipTerms.map(({ label, months }, index) => {
+            const price = plan.prices[index];
+            const href = catalogInquiry(`la membresía ${plan.name} con el plan ${label.toLowerCase()}`);
+            return (
+              <div class="rate" data-term={months}>
+                <p class="sr-only">Plazo {label.toLowerCase()}</p>
+                <p class="amount"><strong>{formatCatalogPrice(price)}</strong> <span>/ mes</span></p>
+                {months > 1 && <p class="mt-1 text-sm text-muted">Pago anticipado de <strong class="text-ink">{formatCatalogPrice(price * months)}</strong></p>}
+                <ButtonLink variant="outline" class="plan-action" href={href}>Consultar {plan.name}</ButtonLink>
+              </div>
+            );
+          })}
+        </div>
+        <ul class="mt-4 grid list-disc gap-1 pl-4 text-sm leading-relaxed text-muted">
+          {plan.includes.map((item) => <li>{item}</li>)}
+        </ul>
+        {plan.review && <p class="mt-2 text-sm text-muted">{plan.review}</p>}
+      </article>
+    ))}
+  </div>
+
+  <p class="mt-5 max-w-[65ch] text-sm text-muted">Las clases de regalo aplican a movimiento o prácticas holísticas, sujetas a cupo. El ritual individual adicional para miembros cuesta $160.000.</p>
+  <div class="mt-5 flex flex-wrap gap-3">
+    <ButtonLink href={catalogDocuments.memberships} variant="outline" data-astro-reload download>Descargar catálogo 2027 (PDF)</ButtonLink>
+    <a class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={routes.plans}>Ver opciones de primera visita <span class="ml-2" aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
+<style>
+  .terms { display: flex; flex-wrap: wrap; gap: .35rem; }
+  .terms label { cursor: pointer; }
+  .terms span { display: inline-grid; min-height: 2.75rem; place-items: center; border: 1px solid var(--palette-line); border-radius: 999px; padding: .4rem .74rem; font-size: .875rem; font-weight: 650; }
+  .terms input:checked + span { border-color: var(--palette-brand); background: var(--palette-brand); color: var(--palette-on-brand); }
+  .terms input:focus-visible + span { outline: 2px solid var(--palette-brand); outline-offset: 3px; }
+  .terms label:hover span { border-color: var(--palette-brand); }
+  .plans { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(.55rem, 1.8vw, 1.5rem); }
+  .plan { min-width: 0; border-top: 2px solid var(--palette-line); background: var(--palette-surface); padding: clamp(.7rem,2vw,1.4rem); }
+  .plan h3 { font-size: clamp(1.55rem,3.1vw,2.65rem); margin-block-end: .5rem; }
+  .rate + .rate { margin-block-start: .65rem; }
+  .amount { line-height: 1.2; }
+  .amount strong { font-size: clamp(.98rem,3.8vw,1.65rem); display: inline-block; font-variant-numeric: tabular-nums; }
+  .amount span { color: var(--palette-muted); font-size: .82rem; white-space: nowrap; }
+  .plan :global(.plan-action) { font-size: .82rem; padding-inline: .65rem; margin-block-start: .7rem; max-width: 100%; }
+  @supports selector(:has(*)) {
+    .catalog:has(input[value="1"]:checked) .rate:not([data-term="1"]),
+    .catalog:has(input[value="3"]:checked) .rate:not([data-term="3"]),
+    .catalog:has(input[value="6"]:checked) .rate:not([data-term="6"]),
+    .catalog:has(input[value="12"]:checked) .rate:not([data-term="12"]) { display: none; }
+    .rate + .rate { margin-block-start: 0; }
+  }
+  @media (min-width: 63rem) { .plans { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+</style>

@@ -1,0 +1,20 @@
+---
+import { whatsappUrl } from '../../config/site';
+import ButtonLink from './ButtonLink.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  label?: string;
+}
+
+const { title, description, label = 'Escribir por WhatsApp' } = Astro.props;
+---
+
+<section class="bg-surface py-14">
+  <div class="wrap">
+    <h2 class="mb-4">{title}</h2>
+    <p class="mb-5 max-w-[60ch] text-muted">{description}</p>
+    <ButtonLink href={whatsappUrl}>{label}</ButtonLink>
+  </div>
+</section>

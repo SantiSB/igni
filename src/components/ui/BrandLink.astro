@@ -1,0 +1,13 @@
+---
+import { routes, site } from '../../config/site';
+
+interface Props {
+  size?: 'header' | 'footer';
+}
+
+const { size = 'header' } = Astro.props;
+---
+
+<a class="flex shrink-0 items-center text-ink" href={routes.home} aria-label={`${site.name}, inicio`}>
+  <span class:list={['brand-mask', size === 'header' ? 'w-[3.5625rem]' : 'w-20']} aria-hidden="true"></span>
+</a>

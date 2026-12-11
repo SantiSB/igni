@@ -1,0 +1,118 @@
+---
+import heroPhoto from '../../assets/community-sound-scape.webp';
+import ArchivePhoto from '../../components/ui/ArchivePhoto.astro';
+import ButtonLink from '../../components/ui/ButtonLink.astro';
+import FeatureGrid from '../../components/ui/FeatureGrid.astro';
+import MediaGallery from '../../components/ui/MediaGallery.astro';
+import SiteImage from '../../components/ui/SiteImage.astro';
+import { locationLabel, routes, whatsappUrl } from '../../config/site';
+import { communityBenefits, communityImages } from '../../content/community';
+import { archiveCollections } from '../../content/media-archive';
+import Site from '../../layouts/Site.astro';
+
+const description = 'Encuentra talleres, música y encuentros de bienestar en Chapinero Alto, Bogotá, o crea una experiencia con la comunidad de Igni.';
+const stories = archiveCollections.filter(({ id }) => id === 'apertura' || id === 'sound-scape');
+const eventsContact = `${whatsappUrl}?${new URLSearchParams({ text: 'Hola, Igni. Quiero conocer los próximos encuentros de la comunidad.' })}`;
+const collaborationContact = `${whatsappUrl}?${new URLSearchParams({ text: 'Hola, Igni. Quisiera proponer una colaboración para la comunidad.' })}`;
+---
+
+<Site metadata={{ title: 'Comunidad, eventos y espacios en Bogotá | Igni', description }}>
+  <header class="community-entry" id="comunidad">
+    <SiteImage src={heroPhoto} alt="Una sesión de Sound Scape iluminada por velas en Igni"
+      widths={[420, 640, 800, 1000, 1280, 1600]} sizes="100vw" class="community-image" avif priority />
+    <div class="wrap community-entry-content">
+      <p class="eyebrow">{locationLabel}</p>
+      <h1 class="display-heading mt-2">Comunidad <span>Igni.</span></h1>
+      <p class="mt-3 max-w-[42ch] text-hero-muted">Talleres, música y encuentros para compartir.</p>
+      <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
+        <ButtonLink variant="hero" href={eventsContact}>Consultar próximos encuentros <span class="ml-2" aria-hidden="true">↗</span></ButtonLink>
+        <a class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href="#beneficios">Crear con Igni <span class="ml-2" aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap section-space" aria-labelledby="archivo-igni">
+    <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="eyebrow mb-2 text-brand">Archivo de Igni</p>
+        <h2 id="archivo-igni">Así se vive la casa.</h2>
+        <p class="mt-3 max-w-[55ch] text-muted">Recorre la casa y revive los encuentros de nuestra comunidad en fotos y videos.</p>
+      </div>
+      <ButtonLink href={routes.archive} variant="outline">Explorar el archivo <span class="ml-2" aria-hidden="true">↗</span></ButtonLink>
+    </div>
+    <div class="grid gap-4 layout:grid-cols-2">
+      {stories.map(({ id, title, cover, href, description: story }) => (
+        <article class="story">
+          <a class="group block" href={href}>
+            <div class="story-frame">
+              <ArchivePhoto photo={cover} alt="" sizes="(min-width: 44rem) 45vw, 94vw" />
+            </div>
+            <div class="story-copy">
+              {id === 'sound-scape' ? (
+                <time class="eyebrow text-brand" datetime="2026-12-06">6 de diciembre de 2026</time>
+              ) : (
+                <p class="eyebrow text-brand">Primeros encuentros</p>
+              )}
+              <h3 class="mt-2 flex justify-between gap-3">{title} <span class="text-brand" aria-hidden="true">↗</span></h3>
+              <p class="mt-2 text-muted">{story}</p>
+            </div>
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="bg-surface py-[clamp(2.5rem,6vw,5rem)]" id="beneficios" aria-labelledby="colaborar">
+    <div class="wrap">
+      <div class="split-layout items-end">
+        <div>
+          <p class="eyebrow mb-2 text-brand">Facilitadores, marcas y creadores</p>
+          <h2 id="colaborar">Crea con Igni.</h2>
+        </div>
+        <div class="max-w-[60ch] text-muted">
+          <p>Igni es un espacio vivo que se construye en comunidad. Reúne a quienes buscan crear, compartir y ampliar experiencias de bienestar con sentido.</p>
+          <p class="mt-3">En la casa puedes reunir personas, poner en marcha ideas y darles continuidad.</p>
+        </div>
+      </div>
+      <div class="mt-6">
+        <FeatureGrid items={communityBenefits} />
+      </div>
+      <details class="mt-6 border-t border-line">
+        <summary class="min-h-11 cursor-pointer py-3 font-semibold">Ver espacios y momentos de encuentro</summary>
+        <div class="pt-2"><MediaGallery images={communityImages} /></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap section-space" aria-labelledby="propuesta">
+    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
+      <div>
+        <h2 id="propuesta">Lo que creas también transforma.</h2>
+        <p class="mt-3 max-w-[55ch] text-muted">Si tienes una propuesta de bienestar, cuéntanos cómo podemos llevarla a la comunidad.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <ButtonLink href={collaborationContact}>Proponer una colaboración <span class="ml-2" aria-hidden="true">↗</span></ButtonLink>
+        <ButtonLink href={routes.participate} variant="outline">Formas de ser parte</ButtonLink>
+      </div>
+    </div>
+  </section>
+</Site>
+
+<style>
+  .community-entry { isolation: isolate; position: relative; display: grid; align-items: end; min-height: clamp(24rem,44vw,38rem); color: var(--palette-on-hero); background: var(--palette-hero); }
+  .community-entry::before, .community-entry :global(.community-image) { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .community-entry::before { content: ''; z-index: -1; background: var(--hero-shade-narrow); }
+  .community-entry :global(.community-image) { z-index: -2; object-fit: cover; object-position: 56% 42%; }
+  .community-entry-content { padding-block: clamp(7.5rem,17vw,14rem) clamp(1.75rem,5vw,4rem); }
+  .community-entry h1 span, .community-entry .eyebrow { color: var(--palette-hero-accent); }
+  .community-entry :global(:focus-visible) { outline-color: var(--palette-on-hero); }
+  .story { border-radius: var(--radius-photo); overflow: clip; background: var(--palette-surface); border: 1px solid var(--palette-line); }
+  .story a:focus-visible { outline-offset: -4px; }
+  .story a:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
+  .story-frame { aspect-ratio: 1.8; position: relative; overflow: clip; }
+  .story-frame :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 43%; }
+  .story-copy { padding: clamp(1rem, 2.7vw, 1.8rem); }
+  @media (min-width: 44rem) {
+    .community-entry::before { background: var(--hero-shade-wide); }
+  }
+</style>

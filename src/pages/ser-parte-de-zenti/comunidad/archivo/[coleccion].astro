@@ -1,0 +1,67 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import MediaDialog from '../../../../components/ui/MediaDialog.astro';
+import PageHeading from '../../../../components/ui/PageHeading.astro';
+import { routes } from '../../../../config/site';
+import { archiveCollections } from '../../../../content/media-archive';
+import Site from '../../../../layouts/Site.astro';
+
+export function getStaticPaths() {
+  return archiveCollections.map((collection) => ({ params: { coleccion: collection.id }, props: { collection } }));
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { collection } = Astro.props;
+const { title, description, photos, videos } = collection;
+---
+
+<Site metadata={{ title: `${title} | Archivo de Igni Wellness House`, description }}>
+  <PageHeading eyebrow="Archivo de Igni" description={description}>{title}</PageHeading>
+
+  <div class="wrap section-after-heading">
+    <a class="inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4" href={routes.archive}>
+      <span aria-hidden="true">←</span> Todas las colecciones
+    </a>
+
+    {videos.length > 0 && (
+      <section class="mt-6" aria-labelledby="videos">
+        <h2 class="mb-5" id="videos">Videos</h2>
+        <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" role="list">
+          {videos.map((video) => (
+            <li>
+              <a class="group block h-full overflow-hidden rounded-lg border border-line bg-surface hover:border-ink"
+                href={video.src} data-house-film={video.title} data-astro-reload>
+                <div class="relative grid aspect-[4/3] place-items-center overflow-hidden bg-canvas">
+                  <img src={video.poster} alt="" width={video.width} height={video.height}
+                    loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-contain" />
+                  <span class="absolute grid size-12 place-items-center rounded-full bg-hero-action text-on-hero-action" aria-hidden="true">▶</span>
+                </div>
+                <div class="p-4">
+                  <h3>{video.title}</h3>
+                  {video.description && <p class="mt-2 text-sm text-muted">{video.description}</p>}
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <MediaDialog />
+      </section>
+    )}
+
+    {photos.length > 0 && (
+      <section class="mt-6" aria-labelledby="fotos">
+        <h2 class="mb-5" id="fotos">Fotos</h2>
+        <ul class="columns-2 gap-3 sm:gap-5 lg:columns-3 xl:columns-4" role="list">
+          {photos.map((photo, index) => (
+            <li class="mb-3 break-inside-avoid sm:mb-5">
+              <a class="block overflow-hidden rounded-lg border border-line hover:border-ink" href={photo.src} data-astro-reload>
+                <img src={photo.poster} width={photo.width} height={photo.height} class="h-auto w-full"
+                  loading="lazy" decoding="async" alt={`Foto ${index + 1} de ${title} · Ver en grande`} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </div>
+</Site>

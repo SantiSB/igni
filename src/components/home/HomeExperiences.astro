@@ -1,0 +1,81 @@
+---
+import { routes } from '../../config/site';
+import { getFeaturedExperiences } from '../../content/experience-catalog';
+import SiteImage from '../ui/SiteImage.astro';
+
+const experiences = await getFeaturedExperiences();
+---
+
+<section class="wrap section-space" id="experiencias" aria-labelledby="home-experiences-title">
+  <div class="section-intro">
+    <div>
+      <p class="eyebrow text-brand">Experiencias</p>
+      <h2 class="mt-3" id="home-experiences-title">¿Qué necesitas hoy?</h2>
+    </div>
+    <p class="max-w-[35ch] text-muted">Un ritual de contraste, una práctica de movimiento o un espacio para cuidarte.</p>
+  </div>
+  <div class="experience-grid">
+    {experiences.map(({ id, data }, index) => (
+      <a class:list={['experience', index === 0 && 'featured']} href={`/${id}/`}>
+        <SiteImage
+          src={data.image}
+          alt=""
+          widths={[420, 640, 840, 1100]}
+          sizes={index === 0 ? '(min-width: 51rem) 48vw, 94vw' : '(min-width: 51rem) 38vw, 94vw'}
+          avif
+          class="experience-image"
+        />
+        <div class="relative w-full pr-5">
+          <p class="eyebrow category">{data.category}</p>
+          <h3 class="mt-2">{data.name}</h3>
+          <p class="mt-2 text-hero-muted">{data.summary}</p>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </div>
+      </a>
+    ))}
+  </div>
+  <a class="mt-5 inline-flex min-h-11 items-center font-semibold underline-offset-5 hover:underline" href={routes.experiences}>Ver todas las experiencias <span class="ml-2" aria-hidden="true">→</span></a>
+</section>
+
+<style>
+  .section-intro { display: grid; align-items: end; gap: 1rem; margin-block-end: clamp(1.35rem, 3vw, 2rem); }
+
+  .experience-grid { display: grid; gap: clamp(.65rem, 1.25vw, 1.1rem); }
+
+  .experience {
+    display: flex;
+    align-items: end;
+    min-block-size: clamp(12.5rem, 35vw, 17rem);
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    border-radius: var(--radius-photo);
+    background: var(--palette-hero);
+    color: var(--palette-on-hero);
+    padding: clamp(1rem, 2.4vw, 2rem);
+  }
+
+  .experience.featured { min-block-size: clamp(21rem, 75vw, 34rem); }
+  .featured h3 { font-size: clamp(2.15rem, 4.65vw, 4rem); }
+  .experience:focus-visible { z-index: 1; }
+
+  .experience::before,
+  .experience :global(.experience-image) { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+  .experience::before { content: ''; z-index: -1; background: var(--home-card-shade); }
+  .experience :global(.experience-image) { z-index: -2; object-fit: cover; object-position: center 39%; }
+  .experience.featured :global(.experience-image) { object-position: center 20%; }
+  .category { color: var(--palette-hero-accent); font-size: .72rem; }
+  .arrow { position: absolute; inset-inline-end: 0; inset-block-end: .05em; font-size: 1.25rem; }
+
+  @media (min-width: 51rem) {
+    .section-intro { grid-template-columns: 1fr auto; }
+    .experience-grid { grid-template-columns: 1.36fr 1fr; grid-template-rows: repeat(2, 1fr); }
+    .experience.featured { grid-row: span 2; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .experience :global(.experience-image) { transition: transform 450ms ease-out; }
+    .experience:hover :global(.experience-image) { transform: scale(1.035); }
+  }
+</style>

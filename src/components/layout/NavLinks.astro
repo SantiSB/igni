@@ -1,0 +1,19 @@
+---
+import { navigation } from '../../config/site';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+---
+
+{navigation.map(({ label, href }) => (
+  <a
+    class="text-[.9375rem] text-ink no-underline underline-offset-6 hover:underline aria-[current=page]:underline"
+    href={href}
+    aria-current={currentPath === href ? 'page' : undefined}
+  >
+    {label}
+  </a>
+))}

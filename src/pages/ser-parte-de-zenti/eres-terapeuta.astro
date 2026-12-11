@@ -1,0 +1,22 @@
+---
+import ContactPanel from '../../components/ui/ContactPanel.astro';
+import FeatureGrid from '../../components/ui/FeatureGrid.astro';
+import PageHeading from '../../components/ui/PageHeading.astro';
+import { practiceBenefits } from '../../content/community';
+import Site from '../../layouts/Site.astro';
+
+const description = 'Conoce cómo colaborar con Igni Wellness House y desarrollar tu práctica terapéutica en Chapinero Alto, Bogotá.';
+---
+
+<Site metadata={{ title: 'Colabora con Igni | Terapeutas en Bogotá', description }}>
+  <PageHeading eyebrow="Podemos hacer equipo" description={description}>¿Eres <em>terapeuta?</em></PageHeading>
+  <section class="wrap section-after-heading" aria-labelledby="practica">
+    <h2 id="practica" class="mb-4">Amplía tu práctica</h2>
+    <div class="mb-8 grid max-w-[68ch] gap-3 text-muted">
+      <p>Igni es un espacio para ampliar tu práctica dentro de una casa que integra cuerpo, mente y energía.</p>
+      <p>El equipo trabaja con protocolos guiados y una visión que reúne ciencia y saberes ancestrales. La propuesta es colaborar en procesos sostenidos, además de ofrecer sesiones individuales.</p>
+    </div>
+    <FeatureGrid items={practiceBenefits} />
+  </section>
+  <ContactPanel title="Tu práctica también es fuego" description="Si acompañas procesos de transformación, escríbenos y conversemos sobre cómo trabajar juntos." label="Solicitar información" />
+</Site>

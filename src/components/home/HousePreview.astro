@@ -1,0 +1,114 @@
+---
+import { routes } from '../../config/site';
+import { housePrinciples, spaces } from '../../content/house';
+import { sourceImage } from '../../content/wordpress-media';
+import SiteImage from '../ui/SiteImage.astro';
+
+const [misti, , galeras, , terrace] = spaces;
+const featuredRooms = [
+  { ...misti, image: 'Espacio_3_Zenti.jpg', alt: 'Visualización del interior de Misti con luz ámbar' },
+  { ...galeras, image: 'Wellness_5-Nivel-2.png', alt: 'Visualización del salón de movimiento Galeras' },
+  { ...terrace, floor: 'Terraza', image: 'Eventos.png', alt: 'Material visual de los encuentros de Igni' },
+];
+---
+
+<section class="stone-band section-space" id="espacio" aria-labelledby="conoce-la-casa">
+  <div class="wrap">
+    <div class="section-intro">
+      <div>
+        <p class="eyebrow">La casa</p>
+        <h2 class="mt-3" id="conoce-la-casa">De Misti a<br />Ojos del Salado.</h2>
+      </div>
+      <p class="max-w-[36ch]">Cada salón toma el nombre de un volcán. Recorre la casa desde el sauna del sótano hasta los encuentros en la terraza.</p>
+    </div>
+
+    <igni-room-preview class="room-preview">
+      <div class="room-choices" role="group" aria-label="Explorar los salones" hidden>
+        {featuredRooms.map(({ id, name, floor }, index) => (
+          <button type="button" aria-pressed={index === 0 ? 'true' : 'false'} aria-controls={`home-room-${id}`}>
+            <span>{name}</span> <small>{floor}</small>
+          </button>
+        ))}
+      </div>
+      <div class="min-w-0">
+        {featuredRooms.map(({ id, description, image, alt }, index) => (
+          <figure class="room" id={`home-room-${id}`} hidden={index !== 0}>
+            <div class="room-image">
+              <SiteImage
+                src={sourceImage(image)}
+                alt={alt}
+                widths={[420, 640, 860, 1100]}
+                sizes="(min-width: 51rem) 68vw, 94vw"
+                class={id === 'sotano' ? 'room-photo misti-photo' : 'room-photo'}
+                avif
+              />
+            </div>
+            <figcaption class="mt-3">{description}</figcaption>
+          </figure>
+        ))}
+        <p class="sr-only" data-room-status aria-live="polite"></p>
+        <a class="gallery-link" href={`${routes.house}#galeria`}>Ver todos los espacios <span aria-hidden="true">↗</span></a>
+      </div>
+    </igni-room-preview>
+
+    <details class="principles" id="desde-raiz">
+      <summary class="cursor-pointer text-sm font-semibold">Los principios de Igni</summary>
+      <dl class="mt-4 grid gap-3 layout:grid-cols-2">
+        {housePrinciples.map(({ title, description }) => (
+          <div><dt class="font-semibold">{title}</dt><dd>{description}</dd></div>
+        ))}
+      </dl>
+    </details>
+  </div>
+</section>
+
+<style>
+  .stone-band { background: var(--home-stone); color: var(--home-stone-ink); color-scheme: light; }
+  .stone-band :global(:focus-visible) { outline-color: var(--home-stone-ink); }
+  .stone-band .eyebrow { color: var(--home-stone-accent); }
+  .section-intro { display: grid; gap: 1rem; align-items: end; margin-block-end: clamp(1.35rem, 3vw, 2rem); }
+  .room-preview { display: grid; gap: clamp(.8rem, 2.5vw, 2rem); }
+  .room-choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-self: start; gap: .4rem; }
+
+  .room-choices button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: .25rem;
+    min-block-size: 3.1rem;
+    padding: .5rem;
+    border: 1px solid var(--home-stone-line);
+    border-radius: var(--radius-photo);
+    text-align: start;
+    line-height: 1.25;
+    font-size: .875rem;
+    cursor: pointer;
+  }
+
+  .room-choices button[aria-pressed="true"], .room-choices button:hover { background: var(--home-stone-selection); }
+  .room-choices button[aria-pressed="true"] span { font-weight: 700; }
+  .room-choices small { color: var(--home-stone-accent); }
+  .room-image { aspect-ratio: 1.4; border-radius: var(--radius-photo); overflow: hidden; background: var(--home-stone-selection); }
+  .room-image :global(.room-photo) { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+  .room-image :global(.misti-photo) { object-position: center 43%; }
+  .gallery-link { margin-block-start: .2rem; display: inline-flex; gap: .5rem; align-items: center; min-block-size: 2.75rem; text-decoration: underline; text-underline-offset: .25em; }
+  .principles { margin-block-start: 1.2rem; padding-block-start: 1rem; border-block-start: 1px solid var(--home-stone-line); }
+
+  @media (min-width: 51rem) {
+    .section-intro { grid-template-columns: 1fr auto; }
+    .room-preview { grid-template-columns: clamp(10rem, 17vw, 14rem) minmax(0, 1fr); }
+    .room-choices { grid-template-columns: 1fr; gap: 0; border-block-start: 1px solid var(--home-stone-line); }
+    .room-choices button { flex-direction: row; justify-content: space-between; align-items: center; border-width: 0 0 1px; border-radius: 0; }
+    .room-image { aspect-ratio: 2.25; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .room[data-revealed] .room-image { animation: reveal-room 260ms ease-out; }
+    @keyframes reveal-room { from { opacity: .65; } }
+  }
+</style>
+
+<script>
+  import '../../browser/room-preview';
+</script>

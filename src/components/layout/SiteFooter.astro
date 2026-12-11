@@ -1,0 +1,29 @@
+---
+import { locationLabel, routes, site } from '../../config/site';
+import BrandLink from '../ui/BrandLink.astro';
+---
+
+<footer class="border-t border-line text-muted">
+  <div class="wrap flex min-h-32 flex-wrap items-center justify-between gap-x-8 gap-y-4 py-7">
+    <BrandLink size="footer" />
+    <address>{site.address.street}<br />{locationLabel}</address>
+    <div class="grid gap-1">
+      <a class="wrap-anywhere underline-offset-5 hover:underline" href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
+      <a class="inline-flex min-h-11 w-fit items-center gap-2 underline-offset-5 hover:underline" href={site.social.instagram}>
+        <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.4" cy="6.7" r="1" fill="currentColor" stroke="none" />
+        </svg>
+        Instagram
+      </a>
+    </div>
+  </div>
+  <nav class="wrap flex flex-wrap gap-x-6 gap-y-3 border-t border-line py-5 text-sm nav:pe-16" aria-label="Más sobre Igni">
+    <a class="hover:underline" href={routes.schedule}>Horarios</a>
+    <a class="hover:underline" href={routes.participate}>Ser parte de Igni</a>
+    <a class="hover:underline" href={routes.blog}>Blog</a>
+    <a class="hover:underline" href={routes.terms}>Términos y condiciones</a>
+    <a class="hover:underline" href={routes.privacy}>Tratamiento de datos personales</a>
+  </nav>
+</footer>

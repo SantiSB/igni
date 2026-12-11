@@ -1,0 +1,51 @@
+---
+import { routes } from '../../config/site';
+import ButtonLink from '../ui/ButtonLink.astro';
+import HouseFilms from './HouseFilms.astro';
+---
+
+<section class="community" aria-labelledby="social-wellness-house">
+  <div class="community-media">
+    <img
+      src="/media/archivo/sound-scape/06-12-2026-jy-50-vista.webp"
+      srcset="/media/archivo/sound-scape/06-12-2026-jy-50-vista.webp 560w, /media/archivo/sound-scape/06-12-2026-jy-50.webp 1600w"
+      sizes="(min-width: 51rem) 54vw, 100vw"
+      width="1600"
+      height="1067"
+      alt="Una sesión de música y escucha a la luz de las velas en Sound Scape, Igni"
+      loading="lazy"
+      decoding="async"
+      class="community-photo"
+    />
+  </div>
+  <div class="community-copy">
+    <p class="eyebrow">Comunidad</p>
+    <h2 class="mt-3" id="social-wellness-house">Sanar. Encender.<br />Pertenecer.</h2>
+    <p class="mt-4 max-w-[36ch] text-hero-muted">Una casa para practicar, conversar y compartir. Conoce los eventos, talleres y formas de colaborar con Igni.</p>
+    <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2" id="videos-igni">
+      <ButtonLink href={routes.community} variant="hero">Conocer la comunidad <span class="ml-2" aria-hidden="true">↗</span></ButtonLink>
+      <a class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={routes.archive}>Fotos y videos</a>
+      <HouseFilms />
+    </div>
+  </div>
+</section>
+
+<style>
+  .community {
+    display: grid;
+    background: var(--home-community);
+    color: var(--palette-on-hero);
+  }
+  .community-media { position: relative; aspect-ratio: 1.38; }
+  .community-media :global(.community-photo) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+  .community-copy { padding: clamp(2rem, 6vw, 6rem) var(--site-gutter) clamp(2.6rem, 7vw, 6rem); align-self: center; }
+  .community-copy h2 { font-size: clamp(2.55rem, 5vw, 5.5rem); }
+  .community-copy .eyebrow { color: var(--palette-hero-accent); }
+  .community-copy :global(:focus-visible) { outline-color: var(--palette-on-hero); }
+
+  @media (min-width: 51rem) {
+    .community { grid-template-columns: 1.16fr 1fr; }
+    .community-media { aspect-ratio: auto; min-block-size: clamp(27rem, 43vw, 38rem); }
+    .community-copy { padding-inline: clamp(2rem,5.6vw,6rem); }
+  }
+</style>

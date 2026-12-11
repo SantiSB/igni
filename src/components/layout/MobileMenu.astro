@@ -1,0 +1,48 @@
+---
+import { routes, visitPath, visitSectionId, whatsappUrl } from '../../config/site';
+import NavLinks from './NavLinks.astro';
+import ThemeToggle from './ThemeToggle.astro';
+
+interface Props {
+  currentPath: string;
+  cinematic?: boolean;
+}
+
+const { currentPath, cinematic = false } = Astro.props;
+---
+
+<igni-mobile-menu class="nav:hidden">
+  <details>
+    <summary
+      class:list={[
+        'menu-trigger flex min-h-11 cursor-pointer list-none items-center justify-center gap-2 rounded-full border border-line [&::-webkit-details-marker]:hidden',
+        cinematic ? 'px-3.5' : 'size-11 hover:bg-surface',
+      ]}
+      aria-label="Menú"
+    >
+      {cinematic && <span class="text-sm">Menú</span>}
+      <svg class="size-[1.175rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M4 8h16M4 16h16" />
+      </svg>
+    </summary>
+    <nav class="mobile-links absolute inset-x-0 top-[calc(100%+.25rem)] grid max-h-[calc(100svh-var(--site-header-height)-1rem)] gap-1 overflow-auto rounded-xl border border-line bg-canvas p-2 text-ink shadow-menu [&_a]:p-3" aria-label="Principal móvil">
+      <NavLinks currentPath={currentPath} />
+      <a class="text-[.9375rem]" href={cinematic ? `#${visitSectionId}` : visitPath}>Visítanos</a>
+      {cinematic && <>
+        <a class="text-[.9375rem]" href={routes.schedule}>Horarios</a>
+        <a class="text-[.9375rem]" href={whatsappUrl}>WhatsApp</a>
+        <div class="flex items-center justify-between border-t border-line px-3 py-1">
+          <span class="text-[.9375rem]">Tema</span><ThemeToggle />
+        </div>
+      </>}
+    </nav>
+  </details>
+</igni-mobile-menu>
+
+<style>
+  .menu-trigger { border-color: var(--header-border, var(--palette-line)); }
+</style>
+
+<script>
+  import '../../browser/mobile-menu';
+</script>

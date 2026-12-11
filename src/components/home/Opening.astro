@@ -1,0 +1,25 @@
+<igni-opening class="pointer-events-none absolute inset-0 overflow-hidden motion-reduce:hidden" data-opening aria-hidden="true" hidden>
+  <span class="panel panel-left" data-opening-end></span>
+  <span class="panel panel-right"></span>
+</igni-opening>
+
+<style>
+  .panel {
+    position: absolute;
+    inset-block: 0;
+    width: 50%;
+    background: linear-gradient(180deg, transparent, var(--palette-opening)),
+      linear-gradient(90deg, var(--palette-hero-shadow), var(--palette-opening-glow));
+    animation: open-panel var(--duration-entrance) var(--ease-reveal) both;
+  }
+  .panel-left { inset-inline-start: 0; --direction: -100%; border-inline-end: 1px solid var(--palette-opening-edge); }
+  .panel-right { inset-inline-end: 0; --direction: 100%; border-inline-start: 1px solid var(--palette-opening-edge); }
+  @keyframes open-panel {
+    from { opacity: .83; }
+    to { transform: translateX(var(--direction)); opacity: 0; }
+  }
+</style>
+
+<script>
+  import '../../browser/opening';
+</script>

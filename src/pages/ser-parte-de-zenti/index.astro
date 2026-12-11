@@ -1,0 +1,24 @@
+---
+import ButtonLink from '../../components/ui/ButtonLink.astro';
+import PageHeading from '../../components/ui/PageHeading.astro';
+import { routes } from '../../config/site';
+import Site from '../../layouts/Site.astro';
+
+const description = 'Conoce las formas de colaborar con Igni Wellness House en Bogotá, desde facilitar experiencias hasta ejercer tu práctica terapéutica.';
+---
+
+<Site metadata={{ title: 'Ser parte de Igni | Comunidad y terapeutas', description }}>
+  <PageHeading eyebrow="Igni Wellness House" description={description}>Ser parte <em>de Igni.</em></PageHeading>
+  <section class="wrap section-after-heading grid gap-8 layout:grid-cols-2" aria-label="Formas de participar">
+    <article class="border-t border-line pt-5">
+      <h2>Comunidad</h2>
+      <p class="my-4 text-muted">Crea talleres, encuentros y experiencias con la comunidad de la casa.</p>
+      <ButtonLink variant="outline" href={routes.community}>Explorar comunidad</ButtonLink>
+    </article>
+    <article class="border-t border-line pt-5">
+      <h2>¿Eres terapeuta?</h2>
+      <p class="my-4 text-muted">Conoce los espacios y las formas de colaborar con el equipo de Igni.</p>
+      <ButtonLink variant="outline" href={routes.practice}>Conocer la propuesta</ButtonLink>
+    </article>
+  </section>
+</Site>

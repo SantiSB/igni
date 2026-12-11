@@ -1,0 +1,24 @@
+---
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import CatalogOffers from '../components/ui/CatalogOffers.astro';
+import PageHeading from '../components/ui/PageHeading.astro';
+import { routes, site } from '../config/site';
+import { catalogDocuments, firstVisitOffers } from '../content/catalog-2027';
+import Site from '../layouts/Site.astro';
+
+const description = 'Conoce la clase suelta, el Ritual Termal y la semana de prueba de Igni Wellness House en Bogotá.';
+---
+
+<Site metadata={{ title: `Tu primera visita | ${site.name}`, description }}>
+  <PageHeading eyebrow="Catálogo 2027" description={description}>Tu primera vez en Igni.</PageHeading>
+  <section class="wrap section-after-heading" aria-labelledby="primera-visita">
+    <h2 id="primera-visita" class="mb-5">Elige cómo quieres llegar.</h2>
+    <p class="mb-6 max-w-[65ch] text-muted">Precios del catálogo 2027 con IVA incluido. Consulta por WhatsApp la disponibilidad y la fecha de aplicación.</p>
+    <CatalogOffers offers={firstVisitOffers} />
+    <div class="mt-6 flex flex-wrap gap-3">
+      <ButtonLink variant="outline" href={catalogDocuments.firstVisit} data-astro-reload download>Descargar catálogo de primera visita (PDF)</ButtonLink>
+      <ButtonLink variant="outline" href={routes.thermal}>Conocer las zonas húmedas</ButtonLink>
+      <ButtonLink variant="outline" href={routes.memberships}>Ver membresías</ButtonLink>
+    </div>
+  </section>
+</Site>

@@ -1,0 +1,25 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+interface Props extends HTMLAttributes<'a'> {
+  variant?: 'primary' | 'outline' | 'hero';
+}
+
+const { variant = 'primary', class: className, ...attributes } = Astro.props;
+const variants = {
+  primary: 'border-transparent bg-brand text-on-brand hover:bg-ink hover:text-canvas',
+  outline: 'border-line text-ink hover:border-ink',
+  hero: 'border-transparent bg-hero-action text-on-hero-action hover:bg-hero-action-hover focus-visible:outline-on-hero',
+};
+---
+
+<a
+  class:list={[
+    'inline-flex min-h-11 w-fit items-center justify-center rounded-full border px-5 py-2.5 text-center text-[.9375rem] font-semibold no-underline motion-safe:transition-colors',
+    variants[variant],
+    className,
+  ]}
+  {...attributes}
+>
+  <slot />
+</a>

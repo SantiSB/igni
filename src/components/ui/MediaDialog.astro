@@ -1,0 +1,44 @@
+---
+interface Props {
+  muted?: boolean;
+}
+
+const { muted = false } = Astro.props;
+---
+
+<igni-hero-film>
+  <dialog aria-labelledby="hero-film-title">
+    <div class="film-header">
+      <h2 id="hero-film-title">Video de Igni</h2>
+      <form method="dialog"><button type="submit" autofocus>Cerrar <span aria-hidden="true">×</span></button></form>
+    </div>
+    <video controls muted={muted} playsinline preload="none" aria-label="Video de Igni Wellness House"></video>
+  </dialog>
+</igni-hero-film>
+
+<style>
+  dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    inline-size: min(94vw, 62rem);
+    max-block-size: 92vh;
+    overflow: auto;
+    border: 1px solid var(--hero-border);
+    border-radius: .65rem;
+    padding: .75rem;
+    background: var(--palette-hero-shadow);
+    color: var(--palette-on-hero);
+  }
+  dialog::backdrop { background: rgb(0 0 0 / .78); }
+  .film-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .25rem .35rem .65rem; }
+  h2 { font-size: clamp(1.15rem, 3.4vw, 1.75rem); }
+  button { min-block-size: 2.75rem; padding-inline: .65rem; cursor: pointer; }
+  button:hover { text-decoration: underline; }
+  button:focus-visible { outline-color: var(--palette-on-hero); }
+  video { width: 100%; aspect-ratio: 4 / 3; max-block-size: 73vh; background: var(--palette-hero-shadow); }
+</style>
+
+<script>
+  import '../../browser/hero-film';
+</script>

@@ -1,0 +1,109 @@
+---
+import entrance from '../../assets/wordpress/Wellness_1-Nivel-2.png';
+import { locationLabel } from '../../config/site';
+import SiteImage from '../ui/SiteImage.astro';
+import ButtonLink from '../ui/ButtonLink.astro';
+import HeroFilm from './HeroFilm.astro';
+import Opening from './Opening.astro';
+---
+
+<section class="hero" aria-labelledby="bienvenida">
+  <div class="hero-scene" aria-hidden="true">
+    <SiteImage src={entrance} alt="" sizes="max(100vw, 144svh)" widths={[480, 720, 960, 1195]} class="hero-poster" priority avif />
+    <Opening />
+  </div>
+  <div class="hero-copy wrap">
+    <p class="eyebrow">{locationLabel}</p>
+    <h1 id="bienvenida">Una casa para<br /><em>volver a ti.</em></h1>
+    <p class="hero-description">Sauna, baño frío y movimiento en una casa de bienestar con raíz andina.</p>
+    <div class="hero-actions">
+      <ButtonLink variant="hero" href="#experiencias">Explorar experiencias <span class="ml-2" aria-hidden="true">→</span></ButtonLink>
+      <HeroFilm />
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    background: var(--palette-hero-shadow);
+    color: var(--palette-on-hero);
+    display: grid;
+    align-items: end;
+    min-block-size: 100svh;
+    isolation: isolate;
+    position: relative;
+    padding-block: max(calc(var(--site-header-height) + 9rem), 43svh) clamp(2.2rem, 6vw, 5rem);
+  }
+
+  .hero-scene {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+  }
+
+  .hero-scene::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--hero-shade-narrow);
+    pointer-events: none;
+  }
+
+  .hero-scene :global(.hero-poster) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 56% center;
+  }
+
+  h1 {
+    font-size: clamp(2.65rem, 10.7vw, 7.5rem);
+    font-weight: 450;
+    line-height: .95;
+    margin-block: .19em .22em;
+  }
+
+  h1 em { color: var(--palette-hero-accent); font-style: normal; }
+  .eyebrow { color: var(--palette-hero-accent); }
+  .hero-description {
+    max-inline-size: 39ch;
+    font-size: clamp(1rem, 1.5vw, 1.1875rem);
+    color: var(--palette-hero-muted);
+    margin-block-end: 1.25rem;
+  }
+
+  .hero-actions { display: flex; align-items: flex-start; flex-direction: column; gap: .45rem 1.35rem; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-scene[data-entering] :global(.hero-poster) {
+      animation: enter-room 4.5s cubic-bezier(.17, .6, .3, 1) both;
+    }
+  }
+  @keyframes enter-room {
+    from { transform: scale(1); }
+    to { transform: scale(1.045); }
+  }
+
+  @media (max-width: 51rem) and (max-height: 700px) {
+    .hero {
+      padding-block: max(calc(var(--site-header-height) + 2.75rem), 30svh) 1.5rem;
+    }
+    .hero-description { margin-block-end: .85rem; }
+    .hero-actions { gap: .1rem 1rem; }
+  }
+
+  @media (min-width: 32rem) {
+    .hero-actions { flex-direction: row; align-items: center; flex-wrap: wrap; }
+  }
+  @media (min-width: 51rem) {
+    .hero {
+      padding-block-start: max(calc(var(--site-header-height) + 7rem), 34svh);
+    }
+    .hero-scene::after { background: var(--hero-shade-wide); }
+    .hero-scene :global(.hero-poster) { object-position: center 56%; }
+    h1 { font-size: clamp(5rem, 8.7vw, 8.5rem); }
+  }
+</style>

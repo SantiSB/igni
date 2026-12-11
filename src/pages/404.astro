@@ -1,0 +1,19 @@
+---
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import { routes, site } from '../config/site';
+import Site from '../layouts/Site.astro';
+
+const metadata = {
+  title: `Página no encontrada | ${site.name}`,
+  description: 'No encontramos la página. Puedes volver a Igni Wellness House y seguir explorando la casa.',
+  index: false,
+};
+---
+
+<Site metadata={metadata}>
+  <section class="wrap section-space">
+    <h1 class="display-heading mb-4">Página no encontrada.</h1>
+    <p class="mb-6 max-w-[37rem] text-muted">Puedes volver al inicio y explorar las experiencias de Igni.</p>
+    <ButtonLink href={routes.home}>Volver al inicio</ButtonLink>
+  </section>
+</Site>

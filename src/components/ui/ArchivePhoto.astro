@@ -1,0 +1,19 @@
+---
+import type { archivePhoto } from '../../content/media-archive';
+
+interface Props {
+  photo: Pick<ReturnType<typeof archivePhoto>, 'src' | 'poster' | 'width' | 'height'>;
+  alt: string;
+  sizes: string;
+  class?: string;
+  priority?: boolean;
+}
+
+const { photo, alt, sizes, class: className, priority = false } = Astro.props;
+const previewWidth = Math.round(photo.width * Math.min(1, 560 / Math.max(photo.width, photo.height)));
+const srcset = previewWidth < photo.width ? `${photo.poster} ${previewWidth}w, ${photo.src} ${photo.width}w` : undefined;
+---
+
+<img src={photo.poster} srcset={srcset} sizes={sizes} alt={alt} width={photo.width} height={photo.height}
+  loading={priority ? 'eager' : 'lazy'} fetchpriority={priority ? 'high' : undefined}
+  decoding="async" class={className} />

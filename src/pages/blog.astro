@@ -1,0 +1,15 @@
+---
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import PageHeading from '../components/ui/PageHeading.astro';
+import { routes } from '../config/site';
+import Site from '../layouts/Site.astro';
+
+const description = 'Por ahora no hay artículos publicados en el blog de Igni Wellness House.';
+---
+
+<Site metadata={{ title: 'Blog | Igni Wellness House', description }}>
+  <PageHeading eyebrow="Igni Wellness House" description={description}>Blog.</PageHeading>
+  <section class="wrap section-after-heading" aria-label="Explorar Igni">
+    <ButtonLink variant="outline" href={routes.experiences}>Explorar experiencias</ButtonLink>
+  </section>
+</Site>

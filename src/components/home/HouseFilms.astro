@@ -1,0 +1,20 @@
+---
+import MediaDialog from '../ui/MediaDialog.astro';
+import { houseFilm, presentationFilm } from '../../content/films';
+---
+
+<div class="film-links">
+  <a class="film-link" href={houseFilm.src} data-house-film={houseFilm.label} data-astro-reload>La casa en video <span aria-hidden="true">→</span></a>
+  <details class="other-film">
+    <summary class="cursor-pointer text-sm text-hero-muted">Más videos</summary>
+    <a class="film-link" href={presentationFilm.src} data-house-film={presentationFilm.label} data-astro-reload>{presentationFilm.label} <span aria-hidden="true">→</span></a>
+  </details>
+</div>
+<MediaDialog muted />
+
+<style>
+  .film-links { display: flex; align-items: center; flex-wrap: wrap; gap: .1rem 1rem; }
+  .film-link { display: inline-flex; align-items: center; gap: .5rem; min-block-size: 2.75rem; font-weight: 650; text-decoration: underline; text-underline-offset: .25em; }
+  .other-film summary { display: list-item; padding-block: .65rem; }
+  .other-film .film-link { font-size: .875rem; }
+</style>

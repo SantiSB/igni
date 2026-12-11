@@ -1,0 +1,72 @@
+---
+import { getCollection, render } from 'astro:content';
+import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
+import JsonLd from '../components/seo/JsonLd.astro';
+import ContactPanel from '../components/ui/ContactPanel.astro';
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import DetailList from '../components/ui/DetailList.astro';
+import EditorialCopy from '../components/ui/EditorialCopy.astro';
+import MediaGallery from '../components/ui/MediaGallery.astro';
+import SiteImage from '../components/ui/SiteImage.astro';
+import { routes, site, visitPath } from '../config/site';
+import Site from '../layouts/Site.astro';
+import { breadcrumbs } from '../seo/structured-data';
+
+export const getStaticPaths = (async () => {
+  const experiences = await getCollection('experiences');
+  return experiences.map((experience) => ({
+    params: { experiencia: experience.id },
+    props: { experience },
+  }));
+}) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { experience } = Astro.props;
+const { data } = experience;
+const isThermal = ['sauna', 'terapia-de-contraste'].includes(experience.id);
+const { Content } = await render(experience);
+const metadata = {
+  title: `${data.name} | ${site.name}`,
+  description: data.summary,
+  image: { src: data.image, alt: data.imageAlt },
+};
+
+const trail = breadcrumbs([
+  { label: 'Inicio', path: routes.home },
+  { label: 'Experiencias', path: routes.experiences },
+  { label: data.name, path: Astro.url.pathname },
+]);
+---
+
+<Site metadata={metadata}>
+  <JsonLd value={trail} slot="head" />
+  <article class="wrap section-space split-layout items-start">
+    <div class="min-w-0">
+      <a class="mb-6 inline-block underline underline-offset-5" href={routes.experiences}>Experiencias</a>
+      <p class="eyebrow">{data.category}</p>
+      <h1 class="display-heading mt-3 mb-4">{data.name}</h1>
+      <p class="mb-3 max-w-[37rem] text-xl text-muted">{data.summary}</p>
+      <EditorialCopy>
+        <Content />
+      </EditorialCopy>
+      <DetailList items={data.activities} />
+      <div class="flex flex-wrap gap-3">
+        <ButtonLink href={visitPath}>Cómo llegar</ButtonLink>
+        {isThermal && <ButtonLink href={routes.thermal} variant="outline">Ver planes termales 2027</ButtonLink>}
+      </div>
+    </div>
+    <SiteImage
+      src={data.image}
+      alt={data.imageAlt}
+      widths={[420, 680, 860]}
+      sizes="(min-width: 44rem) min(43vw, 41rem), 94vw"
+    />
+  </article>
+  {data.gallery?.length && (
+    <section class="wrap section-after-heading" aria-labelledby="galeria-experiencia">
+      <h2 id="galeria-experiencia" class="mb-6">La experiencia en imágenes</h2>
+      <MediaGallery images={data.gallery} />
+    </section>
+  )}
+  <ContactPanel title="Consulta tu próxima visita" description="El equipo de Igni puede orientarte sobre la experiencia y los horarios disponibles." label="Consultar por WhatsApp" />
+</Site>
